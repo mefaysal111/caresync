@@ -1,0 +1,133 @@
+/* Reset and Base Styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Inter', Arial, sans-serif;
+    font-size: 16px;
+    color: #333333;
+    background-color: #F5F7FA;
+    line-height: 1.5;
+}
+
+/* Typography */
+h1 {
+    font-size: 28px;
+    font-weight: 700;
+}
+h2 {
+    font-size: 24px;
+    font-weight: 600;
+}
+h3 {
+    font-size: 20px;
+    font-weight: 500;
+}
+p {
+    margin-bottom: 1rem;
+}
+.text-muted {
+    color: #6B7280;
+    font-size: 14px;
+}
+
+/* Navbar */
+.navbar {
+    background-color: #FFFFFF;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+.navbar-brand img {
+    height: 48px;
+}
+.nav-link {
+    color: #1B609F !important;
+    font-weight: 500;
+    transition: color 0.2s;
+}
+.nav-link:hover,
+.nav-link:focus {
+    color: #80CC2B !important;
+}
+
+/* Buttons */
+.btn-primary {
+    background-color: #1B609F;
+    border-color: #1B609F;
+    border-radius: 8px;
+    padding: 10px 20px;
+    font-weight: 500;
+    color: #FFFFFF;
+    transition: background-color 0.2s, border-color 0.2s;
+}
+.btn-primary:hover,
+.btn-primary:focus {
+    background-color: #80CC2B;
+    border-color: #80CC2B;
+}
+.btn-secondary {
+    background-color: #6B7280;
+    border-color: #6B7280;
+    border-radius: 8px;
+    padding: 10px 20px;
+    font-weight: 500;
+    color: #FFFFFF;
+    transition: background-color 0.2s, border-color 0.2s;
+}
+.btn-secondary:hover,
+.btn-secondary:focus {
+    background-color: #80CC2B;
+    border-color: #80CC2B;
+}
+
+/* Cards */
+.card {
+    background-color: #FFFFFF;
+    border: none;
+    border-radius: 12px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    margin-bottom: 30px;
+    padding: 20px;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+.card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15);
+}
+.card-body a{
+    margin-bottom: 10px;
+}
+
+/* Footer */
+footer {
+    background-color: #FFFFFF;
+    color: #6B7280;
+    padding: 20px 0;
+    text-align: center;
+    border-top: 1px solid #E5E7EB;
+}
+
+/* Utilities */
+.container {
+    max-width: 1200px;
+}
+
+/* Responsive Adjustments */
+@media (max-width: 576px) {
+    .navbar {
+        padding: 10px;
+    }
+    .btn-primary,
+    .btn-secondary {
+        padding: 8px 16px;
+        font-size: 14px;
+    }
+    .card {
+        padding: 15px;
+    }
+}

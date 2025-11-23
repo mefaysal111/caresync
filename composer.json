@@ -1,0 +1,19 @@
+{
+    "name": "anama/caresync",
+    "autoload": {
+        "psr-4": {
+            "Anama\\Caresync\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "Anam Arif",
+            "email": "anam.arif22@gmail.com"
+        }
+    ],
+    "require": {
+        "razorpay/razorpay": "^2.9",
+        "vlucas/phpdotenv": "^5.6",
+        "phpmailer/phpmailer": "^6.10"
+    }
+}

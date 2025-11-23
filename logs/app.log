@@ -1,0 +1,1892 @@
+2025-08-14 10:07:30 [patient/appointments.php] Page accessed
+2025-08-14 10:07:30 [patient/appointments.php] User ID: 4, Role: patient
+2025-08-14 10:07:30 [patient/appointments.php] Fetched full_name: Aamir Khan, email: john@localhost.com
+2025-08-14 10:07:30 [patient/appointments.php] Fetched 2 active doctors
+2025-08-14 10:07:30 [patient/appointments.php] Selected doctor_id: 2
+2025-08-14 10:07:30 [patient/appointments.php] Fetched 1 raw slots for doctor_id: 2
+2025-08-14 10:07:30 [patient/appointments.php] Generated 24 recurring slots for rule: MON;06:30-09:30;30
+2025-08-14 10:07:30 [patient/appointments.php] Total available slots: 24
+2025-08-14 10:07:30 [patient/appointments.php] Fetched 3 appointments for patient_id: 4
+2025-08-14 10:07:30 [patient/appointments.php] Rendering page
+2025-08-14 10:07:30 [patient/appointments.php] Rendered booking form with 24 slots
+2025-08-14 10:07:30 [patient/appointments.php] Rendered appointments table with 3 entries
+2025-08-14 10:07:30 [patient/appointments.php] Page rendering complete
+2025-08-14 10:15:58 [patient/appointments.php] Page accessed
+2025-08-14 10:15:58 [patient/appointments.php] User ID: 4, Role: patient
+2025-08-14 10:15:58 [patient/appointments.php] Fetched full_name: Aamir Khan, email: john@localhost.com
+2025-08-14 10:15:58 [patient/appointments.php] Fetched 2 active doctors
+2025-08-14 10:15:58 [patient/appointments.php] Selected doctor_id: 2
+2025-08-14 10:15:58 [patient/appointments.php] Fetched 1 raw slots for doctor_id: 2
+2025-08-14 10:15:58 [patient/appointments.php] Generated 24 recurring slots for rule: MON;06:30-09:30;30
+2025-08-14 10:15:58 [patient/appointments.php] Total available slots: 24
+2025-08-14 10:15:58 [patient/appointments.php] Fetched 3 appointments for patient_id: 4
+2025-08-14 10:15:58 [patient/appointments.php] Rendering page
+2025-08-14 10:15:58 [patient/appointments.php] Rendered booking form with 24 slots
+2025-08-14 10:15:58 [patient/appointments.php] Rendered appointments table with 3 entries
+2025-08-14 10:15:58 [patient/appointments.php] Page rendering complete
+2025-08-14 10:16:02 [patient/appointments.php] Page accessed
+2025-08-14 10:16:02 [patient/appointments.php] User ID: 4, Role: patient
+2025-08-14 10:16:02 [patient/appointments.php] Fetched full_name: Aamir Khan, email: john@localhost.com
+2025-08-14 10:16:02 [patient/appointments.php] Fetched 2 active doctors
+2025-08-14 10:16:02 [patient/appointments.php] Selected doctor_id: 3
+2025-08-14 10:16:02 [patient/appointments.php] Fetched 0 raw slots for doctor_id: 3
+2025-08-14 10:16:02 [patient/appointments.php] Total available slots: 0
+2025-08-14 10:16:02 [patient/appointments.php] Fetched 3 appointments for patient_id: 4
+2025-08-14 10:16:02 [patient/appointments.php] Rendering page
+2025-08-14 10:16:02 [patient/appointments.php] Rendered appointments table with 3 entries
+2025-08-14 10:16:02 [patient/appointments.php] Page rendering complete
+2025-08-14 10:16:05 [patient/appointments.php] Page accessed
+2025-08-14 10:16:05 [patient/appointments.php] User ID: 4, Role: patient
+2025-08-14 10:16:05 [patient/appointments.php] Fetched full_name: Aamir Khan, email: john@localhost.com
+2025-08-14 10:16:05 [patient/appointments.php] Fetched 2 active doctors
+2025-08-14 10:16:05 [patient/appointments.php] Selected doctor_id: 2
+2025-08-14 10:16:05 [patient/appointments.php] Fetched 1 raw slots for doctor_id: 2
+2025-08-14 10:16:05 [patient/appointments.php] Generated 24 recurring slots for rule: MON;06:30-09:30;30
+2025-08-14 10:16:05 [patient/appointments.php] Total available slots: 24
+2025-08-14 10:16:05 [patient/appointments.php] Fetched 3 appointments for patient_id: 4
+2025-08-14 10:16:05 [patient/appointments.php] Rendering page
+2025-08-14 10:16:05 [patient/appointments.php] Rendered booking form with 24 slots
+2025-08-14 10:16:05 [patient/appointments.php] Rendered appointments table with 3 entries
+2025-08-14 10:16:05 [patient/appointments.php] Page rendering complete
+2025-08-14 10:16:08 [patient/appointments.php] Page accessed
+2025-08-14 10:16:08 [patient/appointments.php] User ID: 4, Role: patient
+2025-08-14 10:16:08 [patient/appointments.php] Fetched full_name: Aamir Khan, email: john@localhost.com
+2025-08-14 10:16:08 [patient/appointments.php] Fetched 2 active doctors
+2025-08-14 10:16:08 [patient/appointments.php] Selected doctor_id: 2
+2025-08-14 10:16:08 [patient/appointments.php] Fetched 1 raw slots for doctor_id: 2
+2025-08-14 10:16:08 [patient/appointments.php] Generated 24 recurring slots for rule: MON;06:30-09:30;30
+2025-08-14 10:16:08 [patient/appointments.php] Total available slots: 24
+2025-08-14 10:16:08 [patient/appointments.php] Fetched 3 appointments for patient_id: 4
+2025-08-14 10:16:08 [patient/appointments.php] Processing POST request for Razorpay order creation
+2025-08-14 10:28:29 [patient/appointments.php] Page accessed
+2025-08-14 10:28:29 [patient/appointments.php] User ID: 4, Role: patient
+2025-08-14 10:28:29 [patient/appointments.php] Fetched full_name: Aamir Khan, email: john@localhost.com
+2025-08-14 10:28:29 [patient/appointments.php] Fetched 2 active doctors
+2025-08-14 10:28:29 [patient/appointments.php] Selected doctor_id: 0
+2025-08-14 10:28:29 [patient/appointments.php] Fetched 3 appointments for patient_id: 4
+2025-08-14 10:28:29 [patient/appointments.php] Rendering page
+2025-08-14 10:28:29 [patient/appointments.php] Rendered appointments table with 3 entries
+2025-08-14 10:28:29 [patient/appointments.php] Page rendering complete
+2025-08-14 10:28:32 [patient/appointments.php] Page accessed
+2025-08-14 10:28:32 [patient/appointments.php] User ID: 4, Role: patient
+2025-08-14 10:28:32 [patient/appointments.php] Fetched full_name: Aamir Khan, email: john@localhost.com
+2025-08-14 10:28:32 [patient/appointments.php] Fetched 2 active doctors
+2025-08-14 10:28:32 [patient/appointments.php] Selected doctor_id: 2
+2025-08-14 10:28:32 [patient/appointments.php] Fetched 3 raw slots for doctor_id: 2
+2025-08-14 10:28:32 [patient/appointments.php] Generated 24 recurring slots for rule: MON;06:30-09:30;30
+2025-08-14 10:28:32 [patient/appointments.php] Total available slots: 26
+2025-08-14 10:28:32 [patient/appointments.php] Fetched 3 appointments for patient_id: 4
+2025-08-14 10:28:32 [patient/appointments.php] Rendering page
+2025-08-14 10:28:32 [patient/appointments.php] Rendered booking form with 26 slots
+2025-08-14 10:28:32 [patient/appointments.php] Rendered appointments table with 3 entries
+2025-08-14 10:28:32 [patient/appointments.php] Page rendering complete
+2025-08-14 10:30:01 [patient/appointments.php] Page accessed
+2025-08-14 10:30:01 [patient/appointments.php] User ID: 4, Role: patient
+2025-08-14 10:30:01 [patient/appointments.php] Fetched full_name: Aamir Khan, email: john@localhost.com
+2025-08-14 10:30:01 [patient/appointments.php] Fetched 2 active doctors
+2025-08-14 10:30:01 [patient/appointments.php] Selected doctor_id: 0
+2025-08-14 10:30:01 [patient/appointments.php] Fetched 3 appointments for patient_id: 4
+2025-08-14 10:30:01 [patient/appointments.php] Rendering page
+2025-08-14 10:30:01 [patient/appointments.php] Rendered appointments table with 3 entries
+2025-08-14 10:30:01 [patient/appointments.php] Page rendering complete
+2025-08-14 10:30:03 [patient/appointments.php] Page accessed
+2025-08-14 10:30:03 [patient/appointments.php] User ID: 4, Role: patient
+2025-08-14 10:30:03 [patient/appointments.php] Fetched full_name: Aamir Khan, email: john@localhost.com
+2025-08-14 10:30:03 [patient/appointments.php] Fetched 2 active doctors
+2025-08-14 10:30:03 [patient/appointments.php] Selected doctor_id: 2
+2025-08-14 10:30:03 [patient/appointments.php] Fetched 4 raw slots for doctor_id: 2
+2025-08-14 10:30:03 [patient/appointments.php] Generated 24 recurring slots for rule: MON;06:30-09:30;30
+2025-08-14 10:30:03 [patient/appointments.php] Total available slots: 27
+2025-08-14 10:30:03 [patient/appointments.php] Fetched 3 appointments for patient_id: 4
+2025-08-14 10:30:03 [patient/appointments.php] Rendering page
+2025-08-14 10:30:03 [patient/appointments.php] Rendered booking form with 27 slots
+2025-08-14 10:30:03 [patient/appointments.php] Rendered appointments table with 3 entries
+2025-08-14 10:30:03 [patient/appointments.php] Page rendering complete
+2025-08-14 10:30:07 [patient/appointments.php] Page accessed
+2025-08-14 10:30:07 [patient/appointments.php] User ID: 4, Role: patient
+2025-08-14 10:30:07 [patient/appointments.php] Fetched full_name: Aamir Khan, email: john@localhost.com
+2025-08-14 10:30:07 [patient/appointments.php] Fetched 2 active doctors
+2025-08-14 10:30:07 [patient/appointments.php] Selected doctor_id: 2
+2025-08-14 10:30:07 [patient/appointments.php] Fetched 4 raw slots for doctor_id: 2
+2025-08-14 10:30:07 [patient/appointments.php] Generated 24 recurring slots for rule: MON;06:30-09:30;30
+2025-08-14 10:30:07 [patient/appointments.php] Total available slots: 27
+2025-08-14 10:30:07 [patient/appointments.php] Fetched 3 appointments for patient_id: 4
+2025-08-14 10:30:07 [patient/appointments.php] Processing POST request for Razorpay order creation
+2025-08-14 10:31:10 [patient/appointments.php] Page accessed
+2025-08-14 10:31:10 [patient/appointments.php] User ID: 4, Role: patient
+2025-08-14 10:31:10 [patient/appointments.php] Fetched full_name: Aamir Khan, email: john@localhost.com
+2025-08-14 10:31:10 [patient/appointments.php] Fetched 2 active doctors
+2025-08-14 10:31:10 [patient/appointments.php] Selected doctor_id: 2
+2025-08-14 10:31:10 [patient/appointments.php] Fetched 4 raw slots for doctor_id: 2
+2025-08-14 10:31:10 [patient/appointments.php] Generated 24 recurring slots for rule: MON;06:30-09:30;30
+2025-08-14 10:31:10 [patient/appointments.php] Total available slots: 27
+2025-08-14 10:31:10 [patient/appointments.php] Fetched 3 appointments for patient_id: 4
+2025-08-14 10:31:10 [patient/appointments.php] Rendering page
+2025-08-14 10:31:10 [patient/appointments.php] Rendered booking form with 27 slots
+2025-08-14 10:31:10 [patient/appointments.php] Rendered appointments table with 3 entries
+2025-08-14 10:31:10 [patient/appointments.php] Page rendering complete
+2025-08-14 12:21:52 [patient/appointments.php] Page accessed
+2025-08-14 12:21:52 [patient/appointments.php] User ID: 4, Role: patient
+2025-08-14 12:21:52 [patient/appointments.php] Fetched full_name: Aamir Khan, email: john@localhost.com
+2025-08-14 12:21:52 [patient/appointments.php] Fetched 2 active doctors
+2025-08-14 12:21:52 [patient/appointments.php] Selected doctor_id: 0
+2025-08-14 12:21:52 [patient/appointments.php] Fetched 3 appointments for patient_id: 4
+2025-08-14 12:21:52 [patient/appointments.php] Rendering page
+2025-08-14 12:21:52 [patient/appointments.php] Rendered appointments table with 3 entries
+2025-08-14 12:21:52 [patient/appointments.php] Page rendering complete
+2025-08-14 12:21:55 [patient/appointments.php] Page accessed
+2025-08-14 12:21:55 [patient/appointments.php] User ID: 4, Role: patient
+2025-08-14 12:21:55 [patient/appointments.php] Fetched full_name: Aamir Khan, email: john@localhost.com
+2025-08-14 12:21:55 [patient/appointments.php] Fetched 2 active doctors
+2025-08-14 12:21:55 [patient/appointments.php] Selected doctor_id: 3
+2025-08-14 12:21:55 [patient/appointments.php] Fetched 0 raw slots for doctor_id: 3
+2025-08-14 12:21:55 [patient/appointments.php] Total available slots: 0
+2025-08-14 12:21:55 [patient/appointments.php] Fetched 3 appointments for patient_id: 4
+2025-08-14 12:21:55 [patient/appointments.php] Rendering page
+2025-08-14 12:21:55 [patient/appointments.php] Rendered appointments table with 3 entries
+2025-08-14 12:21:55 [patient/appointments.php] Page rendering complete
+2025-08-14 12:21:59 [patient/appointments.php] Page accessed
+2025-08-14 12:21:59 [patient/appointments.php] User ID: 4, Role: patient
+2025-08-14 12:21:59 [patient/appointments.php] Fetched full_name: Aamir Khan, email: john@localhost.com
+2025-08-14 12:21:59 [patient/appointments.php] Fetched 2 active doctors
+2025-08-14 12:21:59 [patient/appointments.php] Selected doctor_id: 2
+2025-08-14 12:21:59 [patient/appointments.php] Fetched 6 raw slots for doctor_id: 2
+2025-08-14 12:21:59 [patient/appointments.php] Generated 24 recurring slots for rule: MON;06:30-09:30;30
+2025-08-14 12:21:59 [patient/appointments.php] Generated 72 recurring slots for rule: MON,THU;08:00-10:00;15
+2025-08-14 12:21:59 [patient/appointments.php] Total available slots: 92
+2025-08-14 12:21:59 [patient/appointments.php] Fetched 3 appointments for patient_id: 4
+2025-08-14 12:21:59 [patient/appointments.php] Rendering page
+2025-08-14 12:21:59 [patient/appointments.php] Rendered booking form with 92 slots
+2025-08-14 12:21:59 [patient/appointments.php] Rendered appointments table with 3 entries
+2025-08-14 12:21:59 [patient/appointments.php] Page rendering complete
+2025-08-14 12:22:13 [patient/appointments.php] Page accessed
+2025-08-14 12:22:13 [patient/appointments.php] User ID: 4, Role: patient
+2025-08-14 12:22:13 [patient/appointments.php] Fetched full_name: Aamir Khan, email: john@localhost.com
+2025-08-14 12:22:13 [patient/appointments.php] Fetched 2 active doctors
+2025-08-14 12:22:13 [patient/appointments.php] Selected doctor_id: 2
+2025-08-14 12:22:13 [patient/appointments.php] Fetched 6 raw slots for doctor_id: 2
+2025-08-14 12:22:13 [patient/appointments.php] Generated 24 recurring slots for rule: MON;06:30-09:30;30
+2025-08-14 12:22:13 [patient/appointments.php] Generated 72 recurring slots for rule: MON,THU;08:00-10:00;15
+2025-08-14 12:22:13 [patient/appointments.php] Total available slots: 92
+2025-08-14 12:22:13 [patient/appointments.php] Fetched 3 appointments for patient_id: 4
+2025-08-14 12:22:13 [patient/appointments.php] Processing POST request for Razorpay order creation
+2025-08-14 12:22:17 [patient/appointments.php] Page accessed
+2025-08-14 12:22:17 [patient/appointments.php] User ID: 4, Role: patient
+2025-08-14 12:22:17 [patient/appointments.php] Fetched full_name: Aamir Khan, email: john@localhost.com
+2025-08-14 12:22:17 [patient/appointments.php] Fetched 2 active doctors
+2025-08-14 12:22:17 [patient/appointments.php] Selected doctor_id: 2
+2025-08-14 12:22:17 [patient/appointments.php] Fetched 6 raw slots for doctor_id: 2
+2025-08-14 12:22:17 [patient/appointments.php] Generated 24 recurring slots for rule: MON;06:30-09:30;30
+2025-08-14 12:22:17 [patient/appointments.php] Generated 72 recurring slots for rule: MON,THU;08:00-10:00;15
+2025-08-14 12:22:17 [patient/appointments.php] Total available slots: 92
+2025-08-14 12:22:17 [patient/appointments.php] Fetched 3 appointments for patient_id: 4
+2025-08-14 12:22:17 [patient/appointments.php] Rendering page
+2025-08-14 12:22:17 [patient/appointments.php] Rendered booking form with 92 slots
+2025-08-14 12:22:17 [patient/appointments.php] Rendered appointments table with 3 entries
+2025-08-14 12:22:17 [patient/appointments.php] Page rendering complete
+2025-08-14 12:25:16 [patient/appointments.php] Page accessed
+2025-08-14 12:25:16 [patient/appointments.php] User ID: 5, Role: chemist
+2025-08-14 12:25:16 [patient/appointments.php] Invalid role (chemist), redirecting to index.php
+2025-08-17 09:05:22 [patient/appointments.php] Page accessed
+2025-08-17 09:05:22 [patient/appointments.php] User ID: 4, Role: patient
+2025-08-17 09:05:22 [patient/appointments.php] Fetched full_name: Aamir Khan, email: john@localhost.com
+2025-08-17 09:05:22 [patient/appointments.php] Fetched 2 active doctors
+2025-08-17 09:05:22 [patient/appointments.php] Selected doctor_id: 0
+2025-08-17 09:05:22 [patient/appointments.php] Fetched 3 appointments for patient_id: 4
+2025-08-17 09:05:22 [patient/appointments.php] Rendering page
+2025-08-17 09:05:22 [patient/appointments.php] Rendered appointments table with 3 entries
+2025-08-17 09:05:22 [patient/appointments.php] Page rendering complete
+2025-08-17 09:05:24 [patient/appointments.php] Page accessed
+2025-08-17 09:05:24 [patient/appointments.php] User ID: 4, Role: patient
+2025-08-17 09:05:24 [patient/appointments.php] Fetched full_name: Aamir Khan, email: john@localhost.com
+2025-08-17 09:05:24 [patient/appointments.php] Fetched 2 active doctors
+2025-08-17 09:05:24 [patient/appointments.php] Selected doctor_id: 2
+2025-08-17 09:05:24 [patient/appointments.php] Fetched 6 raw slots for doctor_id: 2
+2025-08-17 09:05:24 [patient/appointments.php] Generated 30 recurring slots for rule: MON;06:30-09:30;30
+2025-08-17 09:05:24 [patient/appointments.php] Generated 72 recurring slots for rule: MON,THU;08:00-10:00;15
+2025-08-17 09:05:24 [patient/appointments.php] Total available slots: 106
+2025-08-17 09:05:24 [patient/appointments.php] Fetched 3 appointments for patient_id: 4
+2025-08-17 09:05:24 [patient/appointments.php] Rendering page
+2025-08-17 09:05:24 [patient/appointments.php] Rendered booking form with 106 slots
+2025-08-17 09:05:24 [patient/appointments.php] Rendered appointments table with 3 entries
+2025-08-17 09:05:24 [patient/appointments.php] Page rendering complete
+2025-08-17 09:05:30 [patient/appointments.php] Page accessed
+2025-08-17 09:05:30 [patient/appointments.php] User ID: 4, Role: patient
+2025-08-17 09:05:30 [patient/appointments.php] Fetched full_name: Aamir Khan, email: john@localhost.com
+2025-08-17 09:05:30 [patient/appointments.php] Fetched 2 active doctors
+2025-08-17 09:05:30 [patient/appointments.php] Selected doctor_id: 2
+2025-08-17 09:05:30 [patient/appointments.php] Fetched 6 raw slots for doctor_id: 2
+2025-08-17 09:05:30 [patient/appointments.php] Generated 30 recurring slots for rule: MON;06:30-09:30;30
+2025-08-17 09:05:30 [patient/appointments.php] Generated 72 recurring slots for rule: MON,THU;08:00-10:00;15
+2025-08-17 09:05:30 [patient/appointments.php] Total available slots: 106
+2025-08-17 09:05:30 [patient/appointments.php] Fetched 3 appointments for patient_id: 4
+2025-08-17 09:05:30 [patient/appointments.php] Processing POST request for Razorpay order creation
+2025-08-17 09:10:31 [patient/appointments.php] Page accessed
+2025-08-17 09:10:31 [patient/appointments.php] User ID: 4, Role: patient
+2025-08-17 09:10:31 [patient/appointments.php] Fetched full_name: Aamir Khan, email: john@localhost.com
+2025-08-17 09:10:31 [patient/appointments.php] Fetched 2 active doctors
+2025-08-17 09:10:31 [patient/appointments.php] Selected doctor_id: 2
+2025-08-17 09:10:31 [patient/appointments.php] Fetched 6 raw slots for doctor_id: 2
+2025-08-17 09:10:31 [patient/appointments.php] Generated 30 recurring slots for rule: MON;06:30-09:30;30
+2025-08-17 09:10:31 [patient/appointments.php] Generated 72 recurring slots for rule: MON,THU;08:00-10:00;15
+2025-08-17 09:10:31 [patient/appointments.php] Total available slots: 106
+2025-08-17 09:10:31 [patient/appointments.php] Fetched 3 appointments for patient_id: 4
+2025-08-17 09:10:31 [patient/appointments.php] Rendering page
+2025-08-17 09:10:31 [patient/appointments.php] Rendered booking form with 106 slots
+2025-08-17 09:10:31 [patient/appointments.php] Rendered appointments table with 3 entries
+2025-08-17 09:10:31 [patient/appointments.php] Page rendering complete
+2025-08-18 07:20:45 [doctor/dashboard.php] Page accessed
+2025-08-18 07:20:45 [doctor/dashboard.php] User ID: 2, Role: doctor
+2025-08-18 07:20:45 [doctor/dashboard.php] Fetched full_name: Dr. Sarah Khan
+2025-08-18 07:20:45 [doctor/dashboard.php] Fetched 0 scheduled appointments
+2025-08-18 07:20:45 [doctor/dashboard.php] Fetched 5 available slots
+2025-08-18 07:20:45 [doctor/dashboard.php] Fetched 9 total bookings
+2025-08-18 07:20:45 [doctor/dashboard.php] Fetched 5 recent appointments
+2025-08-18 07:21:32 [doctor/dashboard.php] Page accessed
+2025-08-18 07:21:32 [doctor/dashboard.php] User ID: 2, Role: doctor
+2025-08-18 07:21:32 [doctor/dashboard.php] Fetched full_name: Dr. Sarah Khan
+2025-08-18 07:21:32 [doctor/dashboard.php] Fetched 0 scheduled appointments
+2025-08-18 07:21:32 [doctor/dashboard.php] Fetched 5 available slots
+2025-08-18 07:21:32 [doctor/dashboard.php] Fetched 9 total bookings
+2025-08-18 07:21:32 [doctor/dashboard.php] Fetched 5 recent appointments
+2025-08-18 07:21:32 [doctor/dashboard.php] Fetched 4 upcoming availability slots
+2025-08-18 07:21:32 [doctor/dashboard.php] Page rendering complete
+2025-08-18 07:28:05 [doctor/dashboard.php] Page accessed
+2025-08-18 07:28:05 [doctor/dashboard.php] User ID: 2, Role: doctor
+2025-08-18 07:28:05 [doctor/dashboard.php] Fetched full_name: Dr. Sarah Khan
+2025-08-18 07:28:05 [doctor/dashboard.php] Fetched 0 pending appointments
+2025-08-18 07:28:05 [doctor/dashboard.php] Debug: Pending appointments rows: []
+2025-08-18 07:28:05 [doctor/dashboard.php] Fetched 5 available slots
+2025-08-18 07:28:05 [doctor/dashboard.php] Fetched 9 total bookings
+2025-08-18 07:28:05 [doctor/dashboard.php] Debug: Appointment status counts: {"":7,"completed":2}
+2025-08-18 07:28:05 [doctor/dashboard.php] Fetched 5 recent appointments
+2025-08-18 07:28:05 [doctor/dashboard.php] Fetched 4 upcoming availability slots
+2025-08-18 07:28:05 [doctor/dashboard.php] Page rendering complete
+2025-08-18 07:29:23 [doctor/dashboard.php] Page accessed
+2025-08-18 07:29:23 [doctor/dashboard.php] User ID: 2, Role: doctor
+2025-08-18 07:29:23 [doctor/dashboard.php] Fetched full_name: Dr. Sarah Khan
+2025-08-18 07:29:23 [doctor/dashboard.php] Fetched 5 available slots
+2025-08-18 07:29:23 [doctor/dashboard.php] Fetched 9 total bookings
+2025-08-18 07:29:23 [doctor/dashboard.php] Debug: Appointment status counts: {"":7,"completed":2}
+2025-08-18 07:29:23 [doctor/dashboard.php] Fetched 5 recent appointments
+2025-08-18 07:29:23 [doctor/dashboard.php] Fetched 4 upcoming availability slots
+2025-08-18 07:29:23 [doctor/dashboard.php] Page rendering complete
+2025-08-18 07:30:51 [doctor/dashboard.php] Page accessed
+2025-08-18 07:30:51 [doctor/dashboard.php] User ID: 2, Role: doctor
+2025-08-18 07:30:51 [doctor/dashboard.php] Fetched full_name: Dr. Sarah Khan
+2025-08-18 07:30:51 [doctor/dashboard.php] Fetched 2 available slots
+2025-08-18 07:30:51 [doctor/dashboard.php] Fetched 9 total bookings
+2025-08-18 07:30:51 [doctor/dashboard.php] Debug: Appointment status counts: {"":7,"completed":2}
+2025-08-18 07:30:51 [doctor/dashboard.php] Fetched 5 recent appointments
+2025-08-18 07:30:51 [doctor/dashboard.php] Fetched 2 upcoming availability slots
+2025-08-18 07:30:51 [doctor/dashboard.php] Page rendering complete
+2025-08-18 07:31:02 [doctor/dashboard.php] Page accessed
+2025-08-18 07:31:02 [doctor/dashboard.php] User ID: 2, Role: doctor
+2025-08-18 07:31:02 [doctor/dashboard.php] Fetched full_name: Dr. Sarah Khan
+2025-08-18 07:31:02 [doctor/dashboard.php] Fetched 2 available slots
+2025-08-18 07:31:02 [doctor/dashboard.php] Fetched 9 total bookings
+2025-08-18 07:31:02 [doctor/dashboard.php] Debug: Appointment status counts: {"":7,"completed":2}
+2025-08-18 07:31:02 [doctor/dashboard.php] Fetched 5 recent appointments
+2025-08-18 07:31:02 [doctor/dashboard.php] Fetched 2 upcoming availability slots
+2025-08-18 07:31:02 [doctor/dashboard.php] Page rendering complete
+2025-08-18 07:35:31 [patient/dashboard.php] Page accessed
+2025-08-18 07:35:31 [patient/dashboard.php] User ID: 4, Role: patient
+2025-08-18 07:35:31 [patient/dashboard.php] Fetched full_name: Aamir Khan
+2025-08-18 07:35:31 [patient/dashboard.php] Fetched 0 pending appointments
+2025-08-18 07:35:31 [patient/dashboard.php] Debug: Appointment status counts: {"":7,"completed":3}
+2025-08-18 07:35:31 [patient/dashboard.php] Fetched 3 active prescriptions
+2025-08-18 07:35:31 [patient/dashboard.php] Fetched 5 recent appointments
+2025-08-18 07:35:31 [patient/dashboard.php] Page rendering complete
+2025-08-18 07:37:43 [patient/dashboard.php] Page accessed
+2025-08-18 07:37:43 [patient/dashboard.php] User ID: 4, Role: patient
+2025-08-18 07:37:43 [patient/dashboard.php] Fetched full_name: Aamir Khan
+2025-08-18 07:37:43 [patient/dashboard.php] Fetched 0 pending appointments
+2025-08-18 07:37:43 [patient/dashboard.php] Debug: Appointment status counts: {"":7,"completed":3}
+2025-08-18 07:37:43 [patient/dashboard.php] Fetched 3 active prescriptions
+2025-08-18 07:37:43 [patient/dashboard.php] Fetched 5 recent appointments
+2025-08-18 07:37:43 [patient/dashboard.php] Page rendering complete
+2025-08-18 07:37:46 [patient/dashboard.php] Page accessed
+2025-08-18 07:37:46 [patient/dashboard.php] User ID: 4, Role: patient
+2025-08-18 07:37:46 [patient/dashboard.php] Fetched full_name: Aamir Khan
+2025-08-18 07:37:46 [patient/dashboard.php] Fetched 0 pending appointments
+2025-08-18 07:37:46 [patient/dashboard.php] Debug: Appointment status counts: {"":7,"completed":3}
+2025-08-18 07:37:46 [patient/dashboard.php] Fetched 3 active prescriptions
+2025-08-18 07:37:46 [patient/dashboard.php] Fetched 5 recent appointments
+2025-08-18 07:37:46 [patient/dashboard.php] Page rendering complete
+2025-08-18 07:38:39 [patient/dashboard.php] Page accessed
+2025-08-18 07:38:39 [patient/dashboard.php] User ID: 4, Role: patient
+2025-08-18 07:38:39 [patient/dashboard.php] Fetched full_name: Aamir Khan
+2025-08-18 07:38:39 [patient/dashboard.php] Fetched 0 booked appointments
+2025-08-18 07:38:39 [patient/dashboard.php] Debug: Appointment status counts: {"":7,"completed":3}
+2025-08-18 07:38:39 [patient/dashboard.php] Fetched 3 active prescriptions
+2025-08-18 07:38:39 [patient/dashboard.php] Fetched 5 recent appointments
+2025-08-18 07:38:39 [patient/dashboard.php] Page rendering complete
+2025-08-18 07:38:52 [patient/dashboard.php] Page accessed
+2025-08-18 07:38:52 [patient/dashboard.php] User ID: 4, Role: patient
+2025-08-18 07:38:52 [patient/dashboard.php] Fetched full_name: Aamir Khan
+2025-08-18 07:38:52 [patient/dashboard.php] Fetched 0 booked appointments
+2025-08-18 07:38:52 [patient/dashboard.php] Debug: Appointment status counts: {"":7,"completed":3}
+2025-08-18 07:38:52 [patient/dashboard.php] Fetched 3 active prescriptions
+2025-08-18 07:38:52 [patient/dashboard.php] Fetched 5 recent appointments
+2025-08-18 07:38:52 [patient/dashboard.php] Page rendering complete
+2025-08-18 07:39:42 [patient/dashboard.php] Page accessed
+2025-08-18 07:39:42 [patient/dashboard.php] User ID: 4, Role: patient
+2025-08-18 07:39:42 [patient/dashboard.php] Fetched full_name: Aamir Khan
+2025-08-18 07:39:42 [patient/dashboard.php] Fetched 2 booked appointments
+2025-08-18 07:39:42 [patient/dashboard.php] Debug: Appointment status counts: {"":4,"pending":2,"completed":4}
+2025-08-18 07:39:42 [patient/dashboard.php] Fetched 3 active prescriptions
+2025-08-18 07:39:42 [patient/dashboard.php] Fetched 5 recent appointments
+2025-08-18 07:39:42 [patient/dashboard.php] Page rendering complete
+2025-08-18 07:41:57 [patient/dashboard.php] Page accessed
+2025-08-18 07:41:57 [patient/dashboard.php] User ID: 4, Role: patient
+2025-08-18 07:41:57 [patient/dashboard.php] Fetched full_name: Aamir Khan
+2025-08-18 07:41:57 [patient/dashboard.php] Fetched 2 booked appointments
+2025-08-18 07:41:57 [patient/dashboard.php] Debug: Appointment status counts: {"":5,"pending":2,"completed":4}
+2025-08-18 07:41:57 [patient/dashboard.php] Fetched 3 active prescriptions
+2025-08-18 07:41:57 [patient/dashboard.php] Fetched 5 recent appointments
+2025-08-18 07:41:57 [patient/dashboard.php] Page rendering complete
+2025-08-18 07:43:30 [patient/dashboard.php] Page accessed
+2025-08-18 07:43:30 [patient/dashboard.php] User ID: 4, Role: patient
+2025-08-18 07:43:30 [patient/dashboard.php] Fetched full_name: Aamir Khan
+2025-08-18 07:43:30 [patient/dashboard.php] Fetched 3 booked appointments
+2025-08-18 07:43:30 [patient/dashboard.php] Debug: Appointment status counts: {"":5,"pending":3,"completed":4}
+2025-08-18 07:43:30 [patient/dashboard.php] Fetched 3 active prescriptions
+2025-08-18 07:43:30 [patient/dashboard.php] Fetched 5 recent appointments
+2025-08-18 07:43:30 [patient/dashboard.php] Page rendering complete
+2025-08-18 07:43:47 [patient/dashboard.php] Page accessed
+2025-08-18 07:43:47 [patient/dashboard.php] User ID: 4, Role: patient
+2025-08-18 07:43:47 [patient/dashboard.php] Fetched full_name: Aamir Khan
+2025-08-18 07:43:47 [patient/dashboard.php] Fetched 3 booked appointments
+2025-08-18 07:43:47 [patient/dashboard.php] Debug: Appointment status counts: {"":5,"pending":3,"completed":4}
+2025-08-18 07:43:47 [patient/dashboard.php] Fetched 3 active prescriptions
+2025-08-18 07:43:47 [patient/dashboard.php] Fetched 5 recent appointments
+2025-08-18 07:43:47 [patient/dashboard.php] Page rendering complete
+2025-08-18 07:44:19 [doctor/dashboard.php] Page accessed
+2025-08-18 07:44:19 [doctor/dashboard.php] User ID: 2, Role: doctor
+2025-08-18 07:44:19 [doctor/dashboard.php] Fetched full_name: Dr. Sarah Khan
+2025-08-18 07:44:19 [doctor/dashboard.php] Fetched 1 available slots
+2025-08-18 07:44:19 [doctor/dashboard.php] Fetched 11 total bookings
+2025-08-18 07:44:19 [doctor/dashboard.php] Debug: Appointment status counts: {"":5,"pending":3,"completed":3}
+2025-08-18 07:44:19 [doctor/dashboard.php] Fetched 5 recent appointments
+2025-08-18 07:44:19 [doctor/dashboard.php] Fetched 1 upcoming availability slots
+2025-08-18 07:44:19 [doctor/dashboard.php] Page rendering complete
+2025-08-18 07:45:09 [patient/dashboard.php] Page accessed
+2025-08-18 07:45:09 [patient/dashboard.php] User ID: 4, Role: patient
+2025-08-18 07:45:09 [patient/dashboard.php] Fetched full_name: Aamir Khan
+2025-08-18 07:45:09 [patient/dashboard.php] Fetched 3 booked appointments
+2025-08-18 07:45:09 [patient/dashboard.php] Debug: Appointment status counts: {"":5,"pending":3,"completed":4}
+2025-08-18 07:45:09 [patient/dashboard.php] Fetched 4 active prescriptions
+2025-08-18 07:45:09 [patient/dashboard.php] Fetched 5 recent appointments
+2025-08-18 07:45:09 [patient/dashboard.php] Page rendering complete
+2025-08-18 07:45:16 [patient/dashboard.php] Page accessed
+2025-08-18 07:45:16 [patient/dashboard.php] User ID: 4, Role: patient
+2025-08-18 07:45:16 [patient/dashboard.php] Fetched full_name: Aamir Khan
+2025-08-18 07:45:16 [patient/dashboard.php] Fetched 3 booked appointments
+2025-08-18 07:45:16 [patient/dashboard.php] Debug: Appointment status counts: {"":5,"pending":3,"completed":4}
+2025-08-18 07:45:16 [patient/dashboard.php] Fetched 4 active prescriptions
+2025-08-18 07:45:16 [patient/dashboard.php] Fetched 5 recent appointments
+2025-08-18 07:45:16 [patient/dashboard.php] Page rendering complete
+2025-08-18 07:50:03 [admin/dashboard.php] Page accessed
+2025-08-18 07:50:03 [admin/dashboard.php] User ID: 1, Role: admin
+2025-08-18 07:50:03 [admin/dashboard.php] Fetched full_name: Admin User
+2025-08-18 07:50:04 [admin/dashboard.php] Fetched Razorpay data: totalRevenue=₹3065, successfulPayments=6
+2025-08-18 07:50:04 [admin/dashboard.php] Fetched total_users: 8
+2025-08-18 07:50:04 [admin/dashboard.php] Fetched total_doctors: 2
+2025-08-18 07:50:04 [admin/dashboard.php] Fetched total_patients: 2
+2025-08-18 07:50:04 [admin/dashboard.php] Fetched total_appointments: 3
+2025-08-18 07:50:04 [admin/dashboard.php] Debug: Appointment status counts: {"":"5","pending":"3","completed":"4"}
+2025-08-18 07:50:04 [admin/dashboard.php] Fetched total_all_appointments: 12
+2025-08-18 07:50:04 [admin/dashboard.php] Fetched 5 recent appointments
+2025-08-18 07:50:04 [admin/dashboard.php] Page rendering complete
+2025-08-18 07:50:47 [admin/dashboard.php] Page accessed
+2025-08-18 07:50:47 [admin/dashboard.php] User ID: 1, Role: admin
+2025-08-18 07:50:47 [admin/dashboard.php] Fetched full_name: Admin User
+2025-08-18 07:50:47 [admin/dashboard.php] Fetched Razorpay data: totalRevenue=₹3065, successfulPayments=6
+2025-08-18 07:50:47 [admin/dashboard.php] Fetched total_users: 8
+2025-08-18 07:50:47 [admin/dashboard.php] Fetched total_doctors: 2
+2025-08-18 07:50:47 [admin/dashboard.php] Fetched total_patients: 2
+2025-08-18 07:50:47 [admin/dashboard.php] Fetched total_appointments: 4
+2025-08-18 07:50:47 [admin/dashboard.php] Debug: Appointment status counts: {"":"3","pending":"4","completed":"5"}
+2025-08-18 07:50:47 [admin/dashboard.php] Fetched total_all_appointments: 12
+2025-08-18 07:50:47 [admin/dashboard.php] Fetched 5 recent appointments
+2025-08-18 07:50:47 [admin/dashboard.php] Page rendering complete
+2025-08-18 07:51:25 [admin/dashboard.php] Page accessed
+2025-08-18 07:51:25 [admin/dashboard.php] User ID: 1, Role: admin
+2025-08-18 07:51:25 [admin/dashboard.php] Fetched full_name: Admin User
+2025-08-18 07:51:26 [admin/dashboard.php] Fetched Razorpay data: totalRevenue=₹3065, successfulPayments=6
+2025-08-18 07:51:26 [admin/dashboard.php] Fetched total_users: 8
+2025-08-18 07:51:26 [admin/dashboard.php] Fetched total_doctors: 2
+2025-08-18 07:51:26 [admin/dashboard.php] Fetched total_patients: 2
+2025-08-18 07:51:26 [admin/dashboard.php] Fetched total_appointments: 4
+2025-08-18 07:51:26 [admin/dashboard.php] Debug: Appointment status counts: {"":"3","pending":"4","completed":"5"}
+2025-08-18 07:51:26 [admin/dashboard.php] Fetched total_all_appointments: 12
+2025-08-18 07:51:26 [admin/dashboard.php] Fetched 5 recent appointments
+2025-08-18 07:51:26 [admin/dashboard.php] Page rendering complete
+2025-08-18 07:52:59 [admin/dashboard.php] Page accessed
+2025-08-18 07:52:59 [admin/dashboard.php] User ID: 1, Role: admin
+2025-08-18 07:52:59 [admin/dashboard.php] Fetched full_name: Admin User
+2025-08-18 07:53:00 [admin/dashboard.php] Fetched Razorpay data: totalRevenue=₹3065, successfulPayments=6
+2025-08-18 07:53:00 [admin/dashboard.php] Fetched total_users: 8
+2025-08-18 07:53:00 [admin/dashboard.php] Fetched total_doctors: 2
+2025-08-18 07:53:00 [admin/dashboard.php] Fetched total_patients: 2
+2025-08-18 07:53:00 [admin/dashboard.php] Fetched total_appointments: 4
+2025-08-18 07:53:00 [admin/dashboard.php] Debug: Appointment status counts: {"":"3","pending":"4","completed":"5"}
+2025-08-18 07:53:00 [admin/dashboard.php] Fetched total_all_appointments: 12
+2025-08-18 07:53:00 [admin/dashboard.php] Fetched 5 recent appointments
+2025-08-18 07:53:00 [admin/dashboard.php] Page rendering complete
+2025-08-18 07:53:00 [admin/dashboard.php] Page accessed
+2025-08-18 07:53:00 [admin/dashboard.php] User ID: 1, Role: admin
+2025-08-18 07:53:00 [admin/dashboard.php] Fetched full_name: Admin User
+2025-08-18 07:53:01 [admin/dashboard.php] Fetched Razorpay data: totalRevenue=₹3065, successfulPayments=6
+2025-08-18 07:53:01 [admin/dashboard.php] Fetched total_users: 8
+2025-08-18 07:53:01 [admin/dashboard.php] Fetched total_doctors: 2
+2025-08-18 07:53:01 [admin/dashboard.php] Fetched total_patients: 2
+2025-08-18 07:53:01 [admin/dashboard.php] Fetched total_appointments: 4
+2025-08-18 07:53:01 [admin/dashboard.php] Debug: Appointment status counts: {"":"3","pending":"4","completed":"5"}
+2025-08-18 07:53:01 [admin/dashboard.php] Fetched total_all_appointments: 12
+2025-08-18 07:53:01 [admin/dashboard.php] Fetched 5 recent appointments
+2025-08-18 07:53:01 [admin/dashboard.php] Page rendering complete
+2025-08-18 08:00:36 [admin/dashboard.php] Page accessed
+2025-08-18 08:00:36 [admin/dashboard.php] User ID: 1, Role: admin
+2025-08-18 08:00:36 [admin/dashboard.php] Fetched full_name: Admin User
+2025-08-18 08:00:37 [admin/dashboard.php] Fetched Razorpay data: totalRevenue=₹3065, successfulPayments=6
+2025-08-18 08:00:37 [admin/dashboard.php] Fetched total_users: 8
+2025-08-18 08:00:37 [admin/dashboard.php] Fetched total_doctors: 2
+2025-08-18 08:00:37 [admin/dashboard.php] Fetched total_patients: 2
+2025-08-18 08:00:37 [admin/dashboard.php] Fetched total_appointments: 4
+2025-08-18 08:00:37 [admin/dashboard.php] Debug: Appointment status counts: {"":"3","pending":"4","completed":"5"}
+2025-08-18 08:00:37 [admin/dashboard.php] Fetched total_all_appointments: 12
+2025-08-18 08:00:37 [admin/dashboard.php] Fetched 5 recent appointments
+2025-08-18 08:00:37 [admin/dashboard.php] Page rendering complete
+2025-08-18 08:01:14 [doctor/dashboard.php] Page accessed
+2025-08-18 08:01:14 [doctor/dashboard.php] User ID: 2, Role: doctor
+2025-08-18 08:01:14 [doctor/dashboard.php] Fetched full_name: Dr. Sarah Khan
+2025-08-18 08:01:14 [doctor/dashboard.php] Fetched 1 available slots
+2025-08-18 08:01:14 [doctor/dashboard.php] Fetched 11 total bookings
+2025-08-18 08:01:14 [doctor/dashboard.php] Debug: Appointment status counts: {"":3,"pending":4,"completed":4}
+2025-08-18 08:01:14 [doctor/dashboard.php] Fetched 5 recent appointments
+2025-08-18 08:01:14 [doctor/dashboard.php] Fetched 1 upcoming availability slots
+2025-08-18 08:01:14 [doctor/dashboard.php] Page rendering complete
+2025-08-18 08:01:17 [doctor/prescriptions.php] Page accessed
+2025-08-18 08:01:17 [doctor/prescriptions.php] User ID: 2, Role: doctor
+2025-08-18 08:01:17 [doctor/prescriptions.php] Fetched 4 pending appointments
+2025-08-18 08:01:17 [doctor/prescriptions.php] Fetched 1 chemists
+2025-08-18 08:01:17 [doctor/prescriptions.php] Prepare failed for prescriptions query: Unknown column 'p.medication' in 'field list'
+2025-08-18 08:01:17 [doctor/prescriptions.php] Page rendering complete
+2025-08-18 08:01:41 [doctor/prescriptions.php] Page accessed
+2025-08-18 08:01:41 [doctor/prescriptions.php] User ID: 2, Role: doctor
+2025-08-18 08:01:41 [doctor/prescriptions.php] Fetched 4 pending appointments
+2025-08-18 08:01:41 [doctor/prescriptions.php] Fetched 1 chemists
+2025-08-18 08:01:41 [doctor/prescriptions.php] Prepare failed for prescriptions query: Unknown column 'p.medication' in 'field list'
+2025-08-18 08:01:41 [doctor/prescriptions.php] Fetched patient_id: 4 for appointment_id: 9
+2025-08-18 08:01:41 [doctor/prescriptions.php] Create prescription failed: Insert prepare failed: Unknown column 'medication' in 'field list'
+2025-08-18 08:01:41 [doctor/prescriptions.php] Page rendering complete
+2025-08-18 08:04:13 [doctor/prescriptions.php] Page accessed
+2025-08-18 08:04:13 [doctor/prescriptions.php] User ID: 2, Role: doctor
+2025-08-18 08:04:13 [doctor/prescriptions.php] Fetched 4 pending appointments
+2025-08-18 08:04:13 [doctor/prescriptions.php] Fetched 1 chemists
+2025-08-18 08:04:13 [doctor/prescriptions.php] Prepare failed for prescriptions query: Unknown column 'p.dosage' in 'field list'
+2025-08-18 08:04:13 [doctor/prescriptions.php] Fetched patient_id: 4 for appointment_id: 9
+2025-08-18 08:04:13 [doctor/prescriptions.php] Create prescription failed: Insert prepare failed: Unknown column 'medication' in 'field list'
+2025-08-18 08:04:13 [doctor/prescriptions.php] Page rendering complete
+2025-08-18 08:04:52 [doctor/prescriptions.php] Page accessed
+2025-08-18 08:04:52 [doctor/prescriptions.php] User ID: 2, Role: doctor
+2025-08-18 08:04:52 [doctor/prescriptions.php] Fetched 4 pending appointments
+2025-08-18 08:04:52 [doctor/prescriptions.php] Fetched 1 chemists
+2025-08-18 08:04:52 [doctor/prescriptions.php] Prepare failed for prescriptions query: Unknown column 'p.dosage' in 'field list'
+2025-08-18 08:04:52 [doctor/prescriptions.php] Create prescription failed: Missing required fields
+2025-08-18 08:04:52 [doctor/prescriptions.php] Page rendering complete
+2025-08-18 08:05:03 [doctor/prescriptions.php] Page accessed
+2025-08-18 08:05:03 [doctor/prescriptions.php] User ID: 2, Role: doctor
+2025-08-18 08:05:03 [doctor/prescriptions.php] Fetched 4 pending appointments
+2025-08-18 08:05:03 [doctor/prescriptions.php] Fetched 1 chemists
+2025-08-18 08:05:03 [doctor/prescriptions.php] Prepare failed for prescriptions query: Unknown column 'p.dosage' in 'field list'
+2025-08-18 08:05:03 [doctor/prescriptions.php] Create prescription failed: Missing required fields
+2025-08-18 08:05:03 [doctor/prescriptions.php] Page rendering complete
+2025-08-18 09:18:21 [doctor/prescriptions.php] Page accessed
+2025-08-18 09:18:21 [doctor/prescriptions.php] User ID: 2, Role: doctor
+2025-08-18 09:18:21 [doctor/prescriptions.php] Fetched 4 pending appointments
+2025-08-18 09:18:21 [doctor/prescriptions.php] Fetched 1 chemists
+2025-08-18 09:18:21 [doctor/prescriptions.php] Fetched 4 prescriptions
+2025-08-18 09:18:21 [doctor/prescriptions.php] Create prescription failed: Missing required fields
+2025-08-18 09:18:21 [doctor/prescriptions.php] Page rendering complete
+2025-08-18 09:18:25 [doctor/dashboard.php] Page accessed
+2025-08-18 09:18:25 [doctor/dashboard.php] User ID: 2, Role: doctor
+2025-08-18 09:18:25 [doctor/dashboard.php] Fetched full_name: Dr. Sarah Khan
+2025-08-18 09:18:25 [doctor/dashboard.php] Fetched 1 available slots
+2025-08-18 09:18:25 [doctor/dashboard.php] Fetched 11 total bookings
+2025-08-18 09:18:25 [doctor/dashboard.php] Debug: Appointment status counts: {"":3,"pending":4,"completed":4}
+2025-08-18 09:18:25 [doctor/dashboard.php] Fetched 5 recent appointments
+2025-08-18 09:18:25 [doctor/dashboard.php] Fetched 1 upcoming availability slots
+2025-08-18 09:18:25 [doctor/dashboard.php] Page rendering complete
+2025-08-18 09:18:27 [doctor/prescriptions.php] Page accessed
+2025-08-18 09:18:27 [doctor/prescriptions.php] User ID: 2, Role: doctor
+2025-08-18 09:18:27 [doctor/prescriptions.php] Fetched 4 pending appointments
+2025-08-18 09:18:27 [doctor/prescriptions.php] Fetched 1 chemists
+2025-08-18 09:18:27 [doctor/prescriptions.php] Fetched 4 prescriptions
+2025-08-18 09:18:27 [doctor/prescriptions.php] Page rendering complete
+2025-08-18 09:18:38 [doctor/prescriptions.php] Page accessed
+2025-08-18 09:18:38 [doctor/prescriptions.php] User ID: 2, Role: doctor
+2025-08-18 09:18:38 [doctor/prescriptions.php] Fetched 4 pending appointments
+2025-08-18 09:18:38 [doctor/prescriptions.php] Fetched 1 chemists
+2025-08-18 09:18:38 [doctor/prescriptions.php] Fetched 4 prescriptions
+2025-08-18 09:18:38 [doctor/prescriptions.php] Fetched patient_id: 4 for appointment_id: 12
+2025-08-18 09:18:38 [doctor/prescriptions.php] Inserted prescription for appointment_id: 12
+2025-08-18 09:18:38 [doctor/prescriptions.php] Updated appointment_id: 12 to status 'completed'
+2025-08-18 09:18:38 [doctor/prescriptions.php] Prescription created successfully for appointment_id: 12
+2025-08-18 09:18:38 [doctor/prescriptions.php] Page rendering complete
+2025-08-18 09:18:46 [doctor/dashboard.php] Page accessed
+2025-08-18 09:18:46 [doctor/dashboard.php] User ID: 2, Role: doctor
+2025-08-18 09:18:46 [doctor/dashboard.php] Fetched full_name: Dr. Sarah Khan
+2025-08-18 09:18:46 [doctor/dashboard.php] Fetched 1 available slots
+2025-08-18 09:18:46 [doctor/dashboard.php] Fetched 11 total bookings
+2025-08-18 09:18:46 [doctor/dashboard.php] Debug: Appointment status counts: {"":3,"pending":3,"completed":5}
+2025-08-18 09:18:46 [doctor/dashboard.php] Fetched 5 recent appointments
+2025-08-18 09:18:46 [doctor/dashboard.php] Fetched 1 upcoming availability slots
+2025-08-18 09:18:46 [doctor/dashboard.php] Page rendering complete
+2025-08-18 09:23:31 [doctor/dashboard.php] Page accessed
+2025-08-18 09:23:31 [doctor/dashboard.php] User ID: 2, Role: doctor
+2025-08-18 09:23:31 [doctor/dashboard.php] Fetched full_name: Dr. Sarah Khan
+2025-08-18 09:23:31 [doctor/dashboard.php] Fetched 1 available slots
+2025-08-18 09:23:31 [doctor/dashboard.php] Fetched 11 total bookings
+2025-08-18 09:23:31 [doctor/dashboard.php] Debug: Appointment status counts: {"":3,"pending":3,"completed":5}
+2025-08-18 09:23:31 [doctor/dashboard.php] Fetched 5 recent appointments
+2025-08-18 09:23:31 [doctor/dashboard.php] Fetched 1 upcoming availability slots
+2025-08-18 09:23:31 [doctor/dashboard.php] Page rendering complete
+2025-08-18 09:23:34 [doctor/prescriptions.php] Page accessed
+2025-08-18 09:23:34 [doctor/prescriptions.php] User ID: 2, Role: doctor
+2025-08-18 09:23:34 [doctor/prescriptions.php] Fetched 3 pending appointments
+2025-08-18 09:23:34 [doctor/prescriptions.php] Fetched 1 chemists
+2025-08-18 09:23:34 [doctor/prescriptions.php] Fetched 5 prescriptions
+2025-08-18 09:23:34 [doctor/prescriptions.php] Page rendering complete
+2025-08-18 09:23:54 [doctor/prescriptions.php] Page accessed
+2025-08-18 09:23:54 [doctor/prescriptions.php] User ID: 2, Role: doctor
+2025-08-18 09:23:54 [doctor/prescriptions.php] Fetched 3 pending appointments
+2025-08-18 09:23:54 [doctor/prescriptions.php] Fetched 1 chemists
+2025-08-18 09:23:54 [doctor/prescriptions.php] Fetched 5 prescriptions
+2025-08-18 09:23:54 [doctor/prescriptions.php] Fetched patient_id: 4 for appointment_id: 9
+2025-08-18 09:23:54 [doctor/prescriptions.php] Inserted prescription for appointment_id: 9
+2025-08-18 09:23:54 [doctor/prescriptions.php] Inserted lab report 'TSH' for appointment_id: 9
+2025-08-18 09:23:54 [doctor/prescriptions.php] Updated appointment_id: 9 to status 'completed'
+2025-08-18 09:23:54 [doctor/prescriptions.php] Prescription created successfully for appointment_id: 9, lab report requested: TSH
+2025-08-18 09:23:54 [doctor/prescriptions.php] Page rendering complete
+2025-08-18 09:29:46 [doctor/dashboard.php] Page accessed
+2025-08-18 09:29:46 [doctor/dashboard.php] User ID: 2, Role: doctor
+2025-08-18 09:29:46 [doctor/dashboard.php] Fetched full_name: Dr. Sarah Khan
+2025-08-18 09:29:46 [doctor/dashboard.php] Fetched 1 available slots
+2025-08-18 09:29:46 [doctor/dashboard.php] Fetched 11 total bookings
+2025-08-18 09:29:46 [doctor/dashboard.php] Debug: Appointment status counts: {"":3,"pending":2,"completed":6}
+2025-08-18 09:29:46 [doctor/dashboard.php] Fetched 5 recent appointments
+2025-08-18 09:29:46 [doctor/dashboard.php] Fetched 1 upcoming availability slots
+2025-08-18 09:29:46 [doctor/dashboard.php] Page rendering complete
+2025-08-18 09:29:48 [doctor/dashboard.php] Page accessed
+2025-08-18 09:29:48 [doctor/dashboard.php] User ID: 2, Role: doctor
+2025-08-18 09:29:48 [doctor/dashboard.php] Fetched full_name: Dr. Sarah Khan
+2025-08-18 09:29:48 [doctor/dashboard.php] Fetched 1 available slots
+2025-08-18 09:29:48 [doctor/dashboard.php] Fetched 11 total bookings
+2025-08-18 09:29:48 [doctor/dashboard.php] Debug: Appointment status counts: {"":3,"pending":2,"completed":6}
+2025-08-18 09:29:48 [doctor/dashboard.php] Fetched 5 recent appointments
+2025-08-18 09:29:48 [doctor/dashboard.php] Fetched 1 upcoming availability slots
+2025-08-18 09:29:48 [doctor/dashboard.php] Page rendering complete
+2025-08-18 09:30:58 [patient/dashboard.php] Page accessed
+2025-08-18 09:30:58 [patient/dashboard.php] User ID: 4, Role: patient
+2025-08-18 09:30:59 [patient/dashboard.php] Fetched full_name: Aamir Khan
+2025-08-18 09:30:59 [patient/dashboard.php] Fetched 2 booked appointments
+2025-08-18 09:30:59 [patient/dashboard.php] Debug: Appointment status counts: {"":3,"pending":2,"completed":7}
+2025-08-18 09:30:59 [patient/dashboard.php] Fetched 6 active prescriptions
+2025-08-18 09:30:59 [patient/dashboard.php] Fetched 5 recent appointments
+2025-08-18 09:30:59 [patient/dashboard.php] Page rendering complete
+2025-08-18 09:32:26 [patient/dashboard.php] Page accessed
+2025-08-18 09:32:26 [patient/dashboard.php] User ID: 4, Role: patient
+2025-08-18 09:32:26 [patient/dashboard.php] Fetched full_name: Aamir Khan
+2025-08-18 09:32:26 [patient/dashboard.php] Fetched 3 booked appointments
+2025-08-18 09:32:26 [patient/dashboard.php] Debug: Appointment status counts: {"":3,"pending":3,"completed":7}
+2025-08-18 09:32:26 [patient/dashboard.php] Fetched 6 active prescriptions
+2025-08-18 09:32:26 [patient/dashboard.php] Fetched 5 recent appointments
+2025-08-18 09:32:26 [patient/dashboard.php] Page rendering complete
+2025-08-18 09:32:44 [patient/dashboard.php] Page accessed
+2025-08-18 09:32:44 [patient/dashboard.php] User ID: 4, Role: patient
+2025-08-18 09:32:44 [patient/dashboard.php] Fetched full_name: Aamir Khan
+2025-08-18 09:32:44 [patient/dashboard.php] Fetched 3 booked appointments
+2025-08-18 09:32:44 [patient/dashboard.php] Debug: Appointment status counts: {"":3,"pending":3,"completed":7}
+2025-08-18 09:32:44 [patient/dashboard.php] Fetched 6 active prescriptions
+2025-08-18 09:32:44 [patient/dashboard.php] Fetched 5 recent appointments
+2025-08-18 09:32:44 [patient/dashboard.php] Page rendering complete
+2025-08-18 09:33:00 [doctor/dashboard.php] Page accessed
+2025-08-18 09:33:00 [doctor/dashboard.php] User ID: 2, Role: doctor
+2025-08-18 09:33:00 [doctor/dashboard.php] Fetched full_name: Dr. Sarah Khan
+2025-08-18 09:33:00 [doctor/dashboard.php] Fetched 1 available slots
+2025-08-18 09:33:00 [doctor/dashboard.php] Fetched 12 total bookings
+2025-08-18 09:33:00 [doctor/dashboard.php] Debug: Appointment status counts: {"":3,"pending":3,"completed":6}
+2025-08-18 09:33:00 [doctor/dashboard.php] Fetched 5 recent appointments
+2025-08-18 09:33:00 [doctor/dashboard.php] Fetched 1 upcoming availability slots
+2025-08-18 09:33:00 [doctor/dashboard.php] Page rendering complete
+2025-08-18 09:33:13 [doctor/dashboard.php] Page accessed
+2025-08-18 09:33:13 [doctor/dashboard.php] User ID: 2, Role: doctor
+2025-08-18 09:33:13 [doctor/dashboard.php] Fetched full_name: Dr. Sarah Khan
+2025-08-18 09:33:13 [doctor/dashboard.php] Fetched 1 available slots
+2025-08-18 09:33:13 [doctor/dashboard.php] Fetched 12 total bookings
+2025-08-18 09:33:13 [doctor/dashboard.php] Debug: Appointment status counts: {"":3,"pending":3,"completed":6}
+2025-08-18 09:33:13 [doctor/dashboard.php] Fetched 5 recent appointments
+2025-08-18 09:33:13 [doctor/dashboard.php] Fetched 1 upcoming availability slots
+2025-08-18 09:33:13 [doctor/dashboard.php] Page rendering complete
+2025-08-18 09:33:18 [doctor/prescriptions.php] Page accessed
+2025-08-18 09:33:18 [doctor/prescriptions.php] User ID: 2, Role: doctor
+2025-08-18 09:33:18 [doctor/prescriptions.php] Fetched 3 pending appointments
+2025-08-18 09:33:18 [doctor/prescriptions.php] Fetched 1 chemists
+2025-08-18 09:33:18 [doctor/prescriptions.php] Fetched 6 prescriptions
+2025-08-18 09:33:18 [doctor/prescriptions.php] Page rendering complete
+2025-08-18 09:33:32 [doctor/prescriptions.php] Page accessed
+2025-08-18 09:33:32 [doctor/prescriptions.php] User ID: 2, Role: doctor
+2025-08-18 09:33:32 [doctor/prescriptions.php] Fetched 3 pending appointments
+2025-08-18 09:33:32 [doctor/prescriptions.php] Fetched 1 chemists
+2025-08-18 09:33:32 [doctor/prescriptions.php] Fetched 6 prescriptions
+2025-08-18 09:33:32 [doctor/prescriptions.php] Fetched patient_id: 4 for appointment_id: 14
+2025-08-18 09:33:32 [doctor/prescriptions.php] Inserted prescription for appointment_id: 14
+2025-08-18 09:33:32 [doctor/prescriptions.php] Inserted lab report 'tsh' for appointment_id: 14
+2025-08-18 09:33:32 [doctor/prescriptions.php] Updated appointment_id: 14 to status 'completed'
+2025-08-18 09:33:32 [doctor/prescriptions.php] Prescription created successfully for appointment_id: 14, lab report requested: tsh
+2025-08-18 09:33:32 [doctor/prescriptions.php] Page rendering complete
+2025-08-18 09:42:56 [lab_technician/dashboard.php] Page accessed
+2025-08-18 09:42:56 [lab_technician/dashboard.php] User ID: 6, Role: lab_technician
+2025-08-18 09:42:56 [lab_technician/dashboard.php] Fetched pending_count: 0
+2025-08-18 09:42:56 [lab_technician/dashboard.php] Fetched completed_count: 0
+2025-08-18 09:42:56 [lab_technician/dashboard.php] Page rendering complete
+2025-08-18 09:46:33 [lab_technician/reports.php] Page accessed
+2025-08-18 09:52:35 [lab_technician/reports.php] Page accessed
+2025-08-18 09:52:35 [lab_technician/reports.php] User ID: 6, Role: lab_technician
+2025-08-18 09:52:35 [lab_technician/reports.php] Database query failed (patients): Unknown column 'user_id' in 'field list'
+2025-08-18 09:52:35 [lab_technician/reports.php] Prepare failed for reports query: Unknown column 'u.user_id' in 'on clause'
+2025-08-18 09:52:54 [lab_technician/dashboard.php] Page accessed
+2025-08-18 09:52:54 [lab_technician/dashboard.php] User ID: 6, Role: lab_technician
+2025-08-18 09:52:54 [lab_technician/dashboard.php] Fetched pending_count: 0
+2025-08-18 09:52:54 [lab_technician/dashboard.php] Fetched completed_count: 0
+2025-08-18 09:52:54 [lab_technician/dashboard.php] Page rendering complete
+2025-08-18 09:52:56 [lab_technician/dashboard.php] Page accessed
+2025-08-18 09:52:56 [lab_technician/dashboard.php] User ID: 6, Role: lab_technician
+2025-08-18 09:52:56 [lab_technician/dashboard.php] Fetched pending_count: 0
+2025-08-18 09:52:56 [lab_technician/dashboard.php] Fetched completed_count: 0
+2025-08-18 09:52:56 [lab_technician/dashboard.php] Page rendering complete
+2025-08-18 09:52:57 [lab_technician/reports.php] Page accessed
+2025-08-18 09:52:57 [lab_technician/reports.php] User ID: 6, Role: lab_technician
+2025-08-18 09:52:57 [lab_technician/reports.php] Database query failed (patients): Unknown column 'user_id' in 'field list'
+2025-08-18 09:52:57 [lab_technician/reports.php] Prepare failed for reports query: Unknown column 'u.user_id' in 'on clause'
+2025-08-18 10:04:53 [lab_technician/reports.php] Page accessed
+2025-08-18 10:04:53 [lab_technician/reports.php] User ID: 6, Role: lab_technician
+2025-08-18 10:04:53 [lab_technician/reports.php] Database query failed (patients): Unknown column 'user_id' in 'field list'
+2025-08-18 10:04:53 [lab_technician/reports.php] Prepare failed for reports query: Unknown column 'u.user_id' in 'on clause'
+2025-08-18 10:04:53 [lab_technician/reports.php] Appointment query failed: Unknown column 'u.user_id' in 'on clause'
+2025-08-18 10:04:53 [lab_technician/reports.php] Page rendering complete
+2025-08-18 10:04:56 [lab_technician/reports.php] Page accessed
+2025-08-18 10:04:56 [lab_technician/reports.php] User ID: 6, Role: lab_technician
+2025-08-18 10:04:56 [lab_technician/reports.php] Database query failed (patients): Unknown column 'user_id' in 'field list'
+2025-08-18 10:04:56 [lab_technician/reports.php] Prepare failed for reports query: Unknown column 'u.user_id' in 'on clause'
+2025-08-18 10:04:56 [lab_technician/reports.php] Appointment query failed: Unknown column 'u.user_id' in 'on clause'
+2025-08-18 10:04:56 [lab_technician/reports.php] Page rendering complete
+2025-08-18 10:05:56 [lab_technician/reports.php] Page accessed
+2025-08-18 10:05:56 [lab_technician/reports.php] User ID: 6, Role: lab_technician
+2025-08-18 10:05:56 [lab_technician/reports.php] Database query failed (patients): Unknown column 'user_id' in 'field list'
+2025-08-18 10:05:56 [lab_technician/reports.php] Prepare failed for reports query: Unknown column 'u.user_id' in 'on clause'
+2025-08-18 10:05:56 [lab_technician/reports.php] Appointment query failed: Unknown column 'u.user_id' in 'on clause'
+2025-08-18 10:05:56 [lab_technician/reports.php] Page rendering complete
+2025-08-18 10:07:59 [lab_technician/reports.php] Page accessed
+2025-08-18 10:07:59 [lab_technician/reports.php] User ID: 6, Role: lab_technician
+2025-08-18 10:07:59 [lab_technician/reports.php] Database query failed (patients): Unknown column 'user_id' in 'field list'
+2025-08-18 10:07:59 [lab_technician/reports.php] Prepare failed for reports query: Unknown column 'u.user_id' in 'on clause'
+2025-08-18 10:07:59 [lab_technician/reports.php] Appointment query failed: Unknown column 'u.user_id' in 'on clause'
+2025-08-18 10:07:59 [lab_technician/reports.php] Page rendering complete
+2025-08-18 10:56:27 [lab_technician/reports.php] Page accessed
+2025-08-18 10:56:27 [lab_technician/reports.php] User ID: 6, Role: lab_technician
+2025-08-18 10:56:27 [lab_technician/reports.php] Fetched 2 patients
+2025-08-18 10:56:27 [lab_technician/reports.php] Fetched 2 reports
+2025-08-18 10:56:27 [lab_technician/reports.php] Page rendering complete
+2025-08-18 10:56:48 [lab_technician/reports.php] Page accessed
+2025-08-18 10:56:48 [lab_technician/reports.php] User ID: 6, Role: lab_technician
+2025-08-18 10:56:48 [lab_technician/reports.php] Fetched 2 patients
+2025-08-18 10:56:48 [lab_technician/reports.php] Added lab report 'TSH' for patient_id: 4, appointment_id: 14
+2025-08-18 10:56:48 [lab_technician/reports.php] Fetched 3 reports
+2025-08-18 10:56:48 [lab_technician/reports.php] Page rendering complete
+2025-08-18 10:58:34 [lab_technician/patient_details.php] Page accessed
+2025-08-18 10:58:34 [lab_technician/patient_details.php] Fetching details for patient_id: 4, role: lab_technician
+2025-08-18 10:58:34 [lab_technician/patient_details.php] Fetched patient details for patient_id: 4
+2025-08-18 10:58:34 [lab_technician/patient_details.php] Page rendering complete
+2025-08-18 10:58:38 [lab_technician/reports.php] Page accessed
+2025-08-18 10:58:38 [lab_technician/reports.php] User ID: 6, Role: lab_technician
+2025-08-18 10:58:38 [lab_technician/reports.php] Fetched 2 patients
+2025-08-18 10:58:38 [lab_technician/reports.php] Fetched 3 reports
+2025-08-18 10:58:38 [lab_technician/reports.php] Page rendering complete
+2025-08-18 10:58:46 [lab_technician/reports.php] Page accessed
+2025-08-18 10:58:46 [lab_technician/reports.php] User ID: 6, Role: lab_technician
+2025-08-18 10:58:46 [lab_technician/reports.php] Fetched 2 patients
+2025-08-18 10:58:46 [lab_technician/reports.php] Assigned report_id: 1 to lab_technician_id: 6
+2025-08-18 10:58:46 [lab_technician/reports.php] Fetched 3 reports
+2025-08-18 10:58:46 [lab_technician/reports.php] Page rendering complete
+2025-08-18 11:01:06 [patient/dashboard.php] Page accessed
+2025-08-18 11:01:06 [patient/dashboard.php] User ID: 4, Role: patient
+2025-08-18 11:01:06 [patient/dashboard.php] Fetched full_name: Aamir Khan
+2025-08-18 11:01:06 [patient/dashboard.php] Fetched 2 booked appointments
+2025-08-18 11:01:06 [patient/dashboard.php] Debug: Appointment status counts: {"":3,"pending":2,"completed":8}
+2025-08-18 11:01:06 [patient/dashboard.php] Fetched 7 active prescriptions
+2025-08-18 11:01:06 [patient/dashboard.php] Fetched 5 recent appointments
+2025-08-18 11:01:06 [patient/dashboard.php] Page rendering complete
+2025-08-18 11:01:14 [patient/reports.php] Page accessed
+2025-08-18 11:01:14 [patient/reports.php] User ID: 4, Role: patient
+2025-08-18 11:01:14 [patient/reports.php] Fetched 3 lab reports for patient_id: 4
+2025-08-18 11:01:14 [patient/reports.php] Page rendering complete
+2025-08-18 11:02:02 [lab_technician/reports.php] Page accessed
+2025-08-18 11:02:02 [lab_technician/reports.php] User ID: 6, Role: lab_technician
+2025-08-18 11:02:02 [lab_technician/reports.php] Fetched 2 patients
+2025-08-18 11:02:02 [lab_technician/reports.php] Assigned report_id: 1 to lab_technician_id: 6
+2025-08-18 11:02:02 [lab_technician/reports.php] Fetched 3 reports
+2025-08-18 11:02:02 [lab_technician/reports.php] Page rendering complete
+2025-08-18 11:02:05 [patient/reports.php] Page accessed
+2025-08-18 11:02:05 [patient/reports.php] User ID: 4, Role: patient
+2025-08-18 11:02:05 [patient/reports.php] Fetched 3 lab reports for patient_id: 4
+2025-08-18 11:02:05 [patient/reports.php] Page rendering complete
+2025-08-18 11:02:06 [patient/dashboard.php] Page accessed
+2025-08-18 11:02:06 [patient/dashboard.php] User ID: 4, Role: patient
+2025-08-18 11:02:06 [patient/dashboard.php] Fetched full_name: Aamir Khan
+2025-08-18 11:02:06 [patient/dashboard.php] Fetched 2 booked appointments
+2025-08-18 11:02:06 [patient/dashboard.php] Debug: Appointment status counts: {"":3,"pending":2,"completed":8}
+2025-08-18 11:02:06 [patient/dashboard.php] Fetched 7 active prescriptions
+2025-08-18 11:02:06 [patient/dashboard.php] Fetched 5 recent appointments
+2025-08-18 11:02:06 [patient/dashboard.php] Page rendering complete
+2025-08-18 11:02:09 [patient/reports.php] Page accessed
+2025-08-18 11:02:09 [patient/reports.php] User ID: 4, Role: patient
+2025-08-18 11:02:09 [patient/reports.php] Fetched 3 lab reports for patient_id: 4
+2025-08-18 11:02:09 [patient/reports.php] Page rendering complete
+2025-08-18 11:02:14 [patient/dashboard.php] Page accessed
+2025-08-18 11:02:14 [patient/dashboard.php] User ID: 4, Role: patient
+2025-08-18 11:02:14 [patient/dashboard.php] Fetched full_name: Aamir Khan
+2025-08-18 11:02:14 [patient/dashboard.php] Fetched 2 booked appointments
+2025-08-18 11:02:14 [patient/dashboard.php] Debug: Appointment status counts: {"":3,"pending":2,"completed":8}
+2025-08-18 11:02:14 [patient/dashboard.php] Fetched 7 active prescriptions
+2025-08-18 11:02:14 [patient/dashboard.php] Fetched 5 recent appointments
+2025-08-18 11:02:14 [patient/dashboard.php] Page rendering complete
+2025-08-18 11:03:22 [lab_technician/dashboard.php] Page accessed
+2025-08-18 11:03:22 [lab_technician/dashboard.php] User ID: 6, Role: lab_technician
+2025-08-18 11:03:22 [lab_technician/dashboard.php] Fetched pending_count: 1
+2025-08-18 11:03:22 [lab_technician/dashboard.php] Fetched completed_count: 1
+2025-08-18 11:03:22 [lab_technician/dashboard.php] Page rendering complete
+2025-08-18 11:03:24 [lab_technician/dashboard.php] Page accessed
+2025-08-18 11:03:24 [lab_technician/dashboard.php] User ID: 6, Role: lab_technician
+2025-08-18 11:03:24 [lab_technician/dashboard.php] Fetched pending_count: 1
+2025-08-18 11:03:24 [lab_technician/dashboard.php] Fetched completed_count: 1
+2025-08-18 11:03:24 [lab_technician/dashboard.php] Page rendering complete
+2025-08-18 11:03:26 [patient/dashboard.php] Page accessed
+2025-08-18 11:03:26 [patient/dashboard.php] User ID: 4, Role: patient
+2025-08-18 11:03:26 [patient/dashboard.php] Fetched full_name: Aamir Khan
+2025-08-18 11:03:26 [patient/dashboard.php] Fetched 2 booked appointments
+2025-08-18 11:03:26 [patient/dashboard.php] Debug: Appointment status counts: {"":3,"pending":2,"completed":8}
+2025-08-18 11:03:26 [patient/dashboard.php] Fetched 7 active prescriptions
+2025-08-18 11:03:26 [patient/dashboard.php] Fetched 5 recent appointments
+2025-08-18 11:03:26 [patient/dashboard.php] Page rendering complete
+2025-08-18 11:03:29 [patient/reports.php] Page accessed
+2025-08-18 11:03:29 [patient/reports.php] User ID: 4, Role: patient
+2025-08-18 11:03:29 [patient/reports.php] Fetched 3 lab reports for patient_id: 4
+2025-08-18 11:03:29 [patient/reports.php] Page rendering complete
+2025-08-18 11:03:34 [patient/dashboard.php] Page accessed
+2025-08-18 11:03:34 [patient/dashboard.php] User ID: 4, Role: patient
+2025-08-18 11:03:34 [patient/dashboard.php] Fetched full_name: Aamir Khan
+2025-08-18 11:03:34 [patient/dashboard.php] Fetched 2 booked appointments
+2025-08-18 11:03:34 [patient/dashboard.php] Debug: Appointment status counts: {"":3,"pending":2,"completed":8}
+2025-08-18 11:03:34 [patient/dashboard.php] Fetched 7 active prescriptions
+2025-08-18 11:03:34 [patient/dashboard.php] Fetched 5 recent appointments
+2025-08-18 11:03:34 [patient/dashboard.php] Page rendering complete
+2025-08-18 11:03:49 [patient/reports.php] Page accessed
+2025-08-18 11:03:49 [patient/reports.php] User ID: 4, Role: patient
+2025-08-18 11:03:49 [patient/reports.php] Fetched 3 lab reports for patient_id: 4
+2025-08-18 11:03:49 [patient/reports.php] Page rendering complete
+2025-08-18 11:03:51 [patient/dashboard.php] Page accessed
+2025-08-18 11:03:51 [patient/dashboard.php] User ID: 4, Role: patient
+2025-08-18 11:03:51 [patient/dashboard.php] Fetched full_name: Aamir Khan
+2025-08-18 11:03:51 [patient/dashboard.php] Fetched 2 booked appointments
+2025-08-18 11:03:51 [patient/dashboard.php] Debug: Appointment status counts: {"":3,"pending":2,"completed":8}
+2025-08-18 11:03:51 [patient/dashboard.php] Fetched 7 active prescriptions
+2025-08-18 11:03:51 [patient/dashboard.php] Fetched 5 recent appointments
+2025-08-18 11:03:51 [patient/dashboard.php] Page rendering complete
+2025-08-18 11:04:51 [doctor/dashboard.php] Page accessed
+2025-08-18 11:04:51 [doctor/dashboard.php] User ID: 2, Role: doctor
+2025-08-18 11:04:51 [doctor/dashboard.php] Fetched full_name: Dr. Sarah Khan
+2025-08-18 11:04:51 [doctor/dashboard.php] Fetched 1 available slots
+2025-08-18 11:04:51 [doctor/dashboard.php] Fetched 12 total bookings
+2025-08-18 11:04:51 [doctor/dashboard.php] Debug: Appointment status counts: {"":3,"pending":2,"completed":7}
+2025-08-18 11:04:51 [doctor/dashboard.php] Fetched 5 recent appointments
+2025-08-18 11:04:51 [doctor/dashboard.php] Fetched 1 upcoming availability slots
+2025-08-18 11:04:51 [doctor/dashboard.php] Page rendering complete
+2025-08-18 11:04:53 [doctor/dashboard.php] Page accessed
+2025-08-18 11:04:53 [doctor/dashboard.php] User ID: 2, Role: doctor
+2025-08-18 11:04:53 [doctor/dashboard.php] Fetched full_name: Dr. Sarah Khan
+2025-08-18 11:04:53 [doctor/dashboard.php] Fetched 1 available slots
+2025-08-18 11:04:53 [doctor/dashboard.php] Fetched 12 total bookings
+2025-08-18 11:04:53 [doctor/dashboard.php] Debug: Appointment status counts: {"":3,"pending":2,"completed":7}
+2025-08-18 11:04:53 [doctor/dashboard.php] Fetched 5 recent appointments
+2025-08-18 11:04:53 [doctor/dashboard.php] Fetched 1 upcoming availability slots
+2025-08-18 11:04:53 [doctor/dashboard.php] Page rendering complete
+2025-08-18 11:04:54 [doctor/prescriptions.php] Page accessed
+2025-08-18 11:04:54 [doctor/prescriptions.php] User ID: 2, Role: doctor
+2025-08-18 11:04:54 [doctor/prescriptions.php] Fetched 2 pending appointments
+2025-08-18 11:04:54 [doctor/prescriptions.php] Fetched 1 chemists
+2025-08-18 11:04:54 [doctor/prescriptions.php] Fetched 7 prescriptions
+2025-08-18 11:04:54 [doctor/prescriptions.php] Fetched 3 lab reports
+2025-08-18 11:04:54 [doctor/prescriptions.php] Page rendering complete
+2025-08-18 11:05:06 [lab_technician/patient_details.php] Page accessed
+2025-08-18 11:05:06 [lab_technician/patient_details.php] Fetching details for patient_id: 4, role: doctor
+2025-08-18 11:05:06 [lab_technician/patient_details.php] Fetched patient details for patient_id: 4
+2025-08-18 11:05:06 [lab_technician/patient_details.php] Page rendering complete
+2025-08-18 11:05:08 [doctor/dashboard.php] Page accessed
+2025-08-18 11:05:08 [doctor/dashboard.php] User ID: 2, Role: doctor
+2025-08-18 11:05:08 [doctor/dashboard.php] Fetched full_name: Dr. Sarah Khan
+2025-08-18 11:05:08 [doctor/dashboard.php] Fetched 1 available slots
+2025-08-18 11:05:08 [doctor/dashboard.php] Fetched 12 total bookings
+2025-08-18 11:05:08 [doctor/dashboard.php] Debug: Appointment status counts: {"":3,"pending":2,"completed":7}
+2025-08-18 11:05:08 [doctor/dashboard.php] Fetched 5 recent appointments
+2025-08-18 11:05:08 [doctor/dashboard.php] Fetched 1 upcoming availability slots
+2025-08-18 11:05:08 [doctor/dashboard.php] Page rendering complete
+2025-08-18 11:05:13 [doctor/dashboard.php] Page accessed
+2025-08-18 11:05:13 [doctor/dashboard.php] User ID: 2, Role: doctor
+2025-08-18 11:05:13 [doctor/dashboard.php] Fetched full_name: Dr. Sarah Khan
+2025-08-18 11:05:13 [doctor/dashboard.php] Fetched 1 available slots
+2025-08-18 11:05:13 [doctor/dashboard.php] Fetched 12 total bookings
+2025-08-18 11:05:13 [doctor/dashboard.php] Debug: Appointment status counts: {"":3,"pending":2,"completed":7}
+2025-08-18 11:05:13 [doctor/dashboard.php] Fetched 5 recent appointments
+2025-08-18 11:05:13 [doctor/dashboard.php] Fetched 1 upcoming availability slots
+2025-08-18 11:05:13 [doctor/dashboard.php] Page rendering complete
+2025-08-18 11:05:14 [doctor/prescriptions.php] Page accessed
+2025-08-18 11:05:14 [doctor/prescriptions.php] User ID: 2, Role: doctor
+2025-08-18 11:05:14 [doctor/prescriptions.php] Fetched 2 pending appointments
+2025-08-18 11:05:14 [doctor/prescriptions.php] Fetched 1 chemists
+2025-08-18 11:05:14 [doctor/prescriptions.php] Fetched 7 prescriptions
+2025-08-18 11:05:14 [doctor/prescriptions.php] Fetched 3 lab reports
+2025-08-18 11:05:14 [doctor/prescriptions.php] Page rendering complete
+2025-08-25 10:22:33 [patient/dashboard.php] Page accessed
+2025-08-25 10:22:33 [patient/dashboard.php] User ID: 4, Role: patient
+2025-08-25 10:22:33 [patient/dashboard.php] Fetched full_name: Aamir Khan
+2025-08-25 10:22:33 [patient/dashboard.php] Fetched 2 booked appointments
+2025-08-25 10:22:33 [patient/dashboard.php] Debug: Appointment status counts: {"":3,"pending":2,"completed":8}
+2025-08-25 10:22:33 [patient/dashboard.php] Fetched 7 active prescriptions
+2025-08-25 10:22:33 [patient/dashboard.php] Fetched 5 recent appointments
+2025-08-25 10:22:33 [patient/dashboard.php] Page rendering complete
+2025-08-25 10:22:37 [patient/reports.php] Page accessed
+2025-08-25 10:22:37 [patient/reports.php] User ID: 4, Role: patient
+2025-08-25 10:22:37 [patient/reports.php] Fetched 3 lab reports for patient_id: 4
+2025-08-25 10:22:37 [patient/reports.php] Page rendering complete
+2025-08-25 10:22:40 [patient/dashboard.php] Page accessed
+2025-08-25 10:22:40 [patient/dashboard.php] User ID: 4, Role: patient
+2025-08-25 10:22:40 [patient/dashboard.php] Fetched full_name: Aamir Khan
+2025-08-25 10:22:40 [patient/dashboard.php] Fetched 2 booked appointments
+2025-08-25 10:22:40 [patient/dashboard.php] Debug: Appointment status counts: {"":3,"pending":2,"completed":8}
+2025-08-25 10:22:40 [patient/dashboard.php] Fetched 7 active prescriptions
+2025-08-25 10:22:40 [patient/dashboard.php] Fetched 5 recent appointments
+2025-08-25 10:22:40 [patient/dashboard.php] Page rendering complete
+2025-09-08 07:09:47 [patient/dashboard.php] Page accessed
+2025-09-08 07:09:47 [patient/dashboard.php] User ID: 1, Role: admin
+2025-09-08 07:09:47 [patient/dashboard.php] Invalid role (admin), redirecting to index.php
+2025-09-08 07:09:53 [patient/dashboard.php] Page accessed
+2025-09-08 07:09:53 [patient/dashboard.php] User ID: 1, Role: admin
+2025-09-08 07:09:53 [patient/dashboard.php] Invalid role (admin), redirecting to index.php
+2025-09-08 07:09:58 [doctor/dashboard.php] Page accessed
+2025-09-08 07:09:58 [doctor/dashboard.php] User ID: 1, Role: admin
+2025-09-08 07:09:58 [doctor/dashboard.php] Invalid role (admin), redirecting to index.php
+2025-09-08 07:16:57 [doctor/register.php] Page accessed
+2025-09-08 07:16:57 [doctor/register.php] Page rendering complete
+2025-09-08 07:17:13 [doctor/register.php] Page accessed
+2025-09-08 07:17:13 [doctor/register.php] Page rendering complete
+2025-09-08 07:19:13 [doctor/register.php] Page accessed
+2025-09-08 07:19:13 [doctor/register.php] Page rendering complete
+2025-09-08 07:20:34 [doctor/register.php] Page accessed
+2025-09-08 07:20:34 [doctor/register.php] Inserted user: draasim, user_id: 9
+2025-09-08 07:20:34 [doctor/register.php] Inserted doctor details for user_id: 9, specialization: Pediatrics
+2025-09-08 07:20:34 [doctor/register.php] Doctor registration successful for user_id: 9
+2025-09-08 07:20:34 [doctor/register.php] Page rendering complete
+2025-09-08 07:20:48 [doctor/dashboard.php] Page accessed
+2025-09-08 07:20:48 [doctor/dashboard.php] User ID: 9, Role: doctor
+2025-09-08 07:20:48 [doctor/dashboard.php] Fetched full_name: Dr Aasim Farooq
+2025-09-08 07:20:48 [doctor/dashboard.php] Fetched 0 available slots
+2025-09-08 07:20:48 [doctor/dashboard.php] Fetched 0 total bookings
+2025-09-08 07:20:48 [doctor/dashboard.php] Debug: Appointment status counts: []
+2025-09-08 07:20:48 [doctor/dashboard.php] Fetched 0 recent appointments
+2025-09-08 07:20:48 [doctor/dashboard.php] Fetched 0 upcoming availability slots
+2025-09-08 07:20:48 [doctor/dashboard.php] Page rendering complete
+2025-09-08 07:30:19 [admin/dashboard.php] Page accessed
+2025-09-08 07:30:19 [admin/dashboard.php] User ID: 1, Role: admin
+2025-09-08 07:30:19 [admin/dashboard.php] Fetched full_name: Admin User
+2025-09-08 07:30:21 [admin/dashboard.php] Fetched Razorpay data: totalRevenue=₹3560, successfulPayments=7
+2025-09-08 07:30:21 [admin/dashboard.php] Fetched total_users: 9
+2025-09-08 07:30:21 [admin/dashboard.php] Fetched total_doctors: 3
+2025-09-08 07:30:21 [admin/dashboard.php] Fetched total_patients: 2
+2025-09-08 07:30:21 [admin/dashboard.php] Fetched total_appointments: 2
+2025-09-08 07:30:21 [admin/dashboard.php] Debug: Appointment status counts: {"":"3","pending":"2","completed":"8"}
+2025-09-08 07:30:21 [admin/dashboard.php] Fetched total_all_appointments: 13
+2025-09-08 07:30:21 [admin/dashboard.php] Fetched 5 recent appointments
+2025-09-08 07:30:21 [admin/dashboard.php] Page rendering complete
+2025-09-08 07:30:52 [admin/dashboard.php] Page accessed
+2025-09-08 07:30:52 [admin/dashboard.php] User ID: 1, Role: admin
+2025-09-08 07:30:52 [admin/dashboard.php] Fetched full_name: Admin User
+2025-09-08 07:30:53 [admin/dashboard.php] Fetched Razorpay data: totalRevenue=₹3560, successfulPayments=7
+2025-09-08 07:30:53 [admin/dashboard.php] Fetched total_users: 9
+2025-09-08 07:30:53 [admin/dashboard.php] Fetched total_doctors: 3
+2025-09-08 07:30:53 [admin/dashboard.php] Fetched total_patients: 2
+2025-09-08 07:30:53 [admin/dashboard.php] Fetched total_appointments: 2
+2025-09-08 07:30:53 [admin/dashboard.php] Debug: Appointment status counts: {"":"3","pending":"2","completed":"8"}
+2025-09-08 07:30:53 [admin/dashboard.php] Fetched total_all_appointments: 13
+2025-09-08 07:30:53 [admin/dashboard.php] Fetched 5 recent appointments
+2025-09-08 07:30:53 [admin/dashboard.php] Page rendering complete
+2025-09-08 07:30:58 [admin/dashboard.php] Page accessed
+2025-09-08 07:30:58 [admin/dashboard.php] User ID: 1, Role: admin
+2025-09-08 07:30:58 [admin/dashboard.php] Fetched full_name: Admin User
+2025-09-08 07:30:58 [admin/dashboard.php] Fetched Razorpay data: totalRevenue=₹3560, successfulPayments=7
+2025-09-08 07:30:58 [admin/dashboard.php] Fetched total_users: 9
+2025-09-08 07:30:58 [admin/dashboard.php] Fetched total_doctors: 3
+2025-09-08 07:30:58 [admin/dashboard.php] Fetched total_patients: 2
+2025-09-08 07:30:58 [admin/dashboard.php] Fetched total_appointments: 2
+2025-09-08 07:30:58 [admin/dashboard.php] Debug: Appointment status counts: {"":"3","pending":"2","completed":"8"}
+2025-09-08 07:30:58 [admin/dashboard.php] Fetched total_all_appointments: 13
+2025-09-08 07:30:58 [admin/dashboard.php] Fetched 5 recent appointments
+2025-09-08 07:30:58 [admin/dashboard.php] Page rendering complete
+2025-09-08 07:31:02 [admin/dashboard.php] Page accessed
+2025-09-08 07:31:02 [admin/dashboard.php] User ID: 1, Role: admin
+2025-09-08 07:31:02 [admin/dashboard.php] Fetched full_name: Admin User
+2025-09-08 07:31:02 [admin/dashboard.php] Fetched Razorpay data: totalRevenue=₹3560, successfulPayments=7
+2025-09-08 07:31:02 [admin/dashboard.php] Fetched total_users: 9
+2025-09-08 07:31:02 [admin/dashboard.php] Fetched total_doctors: 3
+2025-09-08 07:31:02 [admin/dashboard.php] Fetched total_patients: 2
+2025-09-08 07:31:02 [admin/dashboard.php] Fetched total_appointments: 2
+2025-09-08 07:31:02 [admin/dashboard.php] Debug: Appointment status counts: {"":"3","pending":"2","completed":"8"}
+2025-09-08 07:31:02 [admin/dashboard.php] Fetched total_all_appointments: 13
+2025-09-08 07:31:02 [admin/dashboard.php] Fetched 5 recent appointments
+2025-09-08 07:31:02 [admin/dashboard.php] Page rendering complete
+2025-09-08 07:31:08 [admin/dashboard.php] Page accessed
+2025-09-08 07:31:08 [admin/dashboard.php] User ID: 1, Role: admin
+2025-09-08 07:31:08 [admin/dashboard.php] Fetched full_name: Admin User
+2025-09-08 07:31:09 [admin/dashboard.php] Fetched Razorpay data: totalRevenue=₹3560, successfulPayments=7
+2025-09-08 07:31:09 [admin/dashboard.php] Fetched total_users: 9
+2025-09-08 07:31:09 [admin/dashboard.php] Fetched total_doctors: 3
+2025-09-08 07:31:09 [admin/dashboard.php] Fetched total_patients: 2
+2025-09-08 07:31:09 [admin/dashboard.php] Fetched total_appointments: 2
+2025-09-08 07:31:09 [admin/dashboard.php] Debug: Appointment status counts: {"":"3","pending":"2","completed":"8"}
+2025-09-08 07:31:09 [admin/dashboard.php] Fetched total_all_appointments: 13
+2025-09-08 07:31:09 [admin/dashboard.php] Fetched 5 recent appointments
+2025-09-08 07:31:09 [admin/dashboard.php] Page rendering complete
+2025-09-08 07:31:13 [admin/dashboard.php] Page accessed
+2025-09-08 07:31:13 [admin/dashboard.php] User ID: 1, Role: admin
+2025-09-08 07:31:13 [admin/dashboard.php] Fetched full_name: Admin User
+2025-09-08 07:31:14 [admin/dashboard.php] Fetched Razorpay data: totalRevenue=₹3560, successfulPayments=7
+2025-09-08 07:31:14 [admin/dashboard.php] Fetched total_users: 9
+2025-09-08 07:31:14 [admin/dashboard.php] Fetched total_doctors: 3
+2025-09-08 07:31:14 [admin/dashboard.php] Fetched total_patients: 2
+2025-09-08 07:31:14 [admin/dashboard.php] Fetched total_appointments: 2
+2025-09-08 07:31:14 [admin/dashboard.php] Debug: Appointment status counts: {"":"3","pending":"2","completed":"8"}
+2025-09-08 07:31:14 [admin/dashboard.php] Fetched total_all_appointments: 13
+2025-09-08 07:31:14 [admin/dashboard.php] Fetched 5 recent appointments
+2025-09-08 07:31:14 [admin/dashboard.php] Page rendering complete
+2025-09-08 07:31:18 [admin/dashboard.php] Page accessed
+2025-09-08 07:31:18 [admin/dashboard.php] User ID: 1, Role: admin
+2025-09-08 07:31:18 [admin/dashboard.php] Fetched full_name: Admin User
+2025-09-08 07:31:19 [admin/dashboard.php] Fetched Razorpay data: totalRevenue=₹3560, successfulPayments=7
+2025-09-08 07:31:19 [admin/dashboard.php] Fetched total_users: 9
+2025-09-08 07:31:19 [admin/dashboard.php] Fetched total_doctors: 3
+2025-09-08 07:31:19 [admin/dashboard.php] Fetched total_patients: 2
+2025-09-08 07:31:19 [admin/dashboard.php] Fetched total_appointments: 2
+2025-09-08 07:31:19 [admin/dashboard.php] Debug: Appointment status counts: {"":"3","pending":"2","completed":"8"}
+2025-09-08 07:31:19 [admin/dashboard.php] Fetched total_all_appointments: 13
+2025-09-08 07:31:19 [admin/dashboard.php] Fetched 5 recent appointments
+2025-09-08 07:31:19 [admin/dashboard.php] Page rendering complete
+2025-09-08 07:31:20 [admin/dashboard.php] Page accessed
+2025-09-08 07:31:20 [admin/dashboard.php] User ID: 1, Role: admin
+2025-09-08 07:31:20 [admin/dashboard.php] Fetched full_name: Admin User
+2025-09-08 07:31:21 [admin/dashboard.php] Fetched Razorpay data: totalRevenue=₹3560, successfulPayments=7
+2025-09-08 07:31:21 [admin/dashboard.php] Fetched total_users: 9
+2025-09-08 07:31:21 [admin/dashboard.php] Fetched total_doctors: 3
+2025-09-08 07:31:21 [admin/dashboard.php] Fetched total_patients: 2
+2025-09-08 07:31:21 [admin/dashboard.php] Fetched total_appointments: 2
+2025-09-08 07:31:21 [admin/dashboard.php] Debug: Appointment status counts: {"":"3","pending":"2","completed":"8"}
+2025-09-08 07:31:21 [admin/dashboard.php] Fetched total_all_appointments: 13
+2025-09-08 07:31:21 [admin/dashboard.php] Fetched 5 recent appointments
+2025-09-08 07:31:21 [admin/dashboard.php] Page rendering complete
+2025-09-08 07:31:43 [admin/dashboard.php] Page accessed
+2025-09-08 07:31:43 [admin/dashboard.php] User ID: 1, Role: admin
+2025-09-08 07:31:43 [admin/dashboard.php] Fetched full_name: Admin User
+2025-09-08 07:31:44 [admin/dashboard.php] Fetched Razorpay data: totalRevenue=₹3560, successfulPayments=7
+2025-09-08 07:31:44 [admin/dashboard.php] Fetched total_users: 9
+2025-09-08 07:31:44 [admin/dashboard.php] Fetched total_doctors: 3
+2025-09-08 07:31:44 [admin/dashboard.php] Fetched total_patients: 2
+2025-09-08 07:31:44 [admin/dashboard.php] Fetched total_appointments: 2
+2025-09-08 07:31:44 [admin/dashboard.php] Debug: Appointment status counts: {"":"3","pending":"2","completed":"8"}
+2025-09-08 07:31:44 [admin/dashboard.php] Fetched total_all_appointments: 13
+2025-09-08 07:31:44 [admin/dashboard.php] Fetched 5 recent appointments
+2025-09-08 07:31:44 [admin/dashboard.php] Page rendering complete
+2025-09-08 07:32:05 [doctor/dashboard.php] Page accessed
+2025-09-08 07:32:05 [doctor/dashboard.php] User ID: 9, Role: doctor
+2025-09-08 07:32:05 [doctor/dashboard.php] Fetched full_name: Dr Aasim Farooq
+2025-09-08 07:32:05 [doctor/dashboard.php] Fetched 0 available slots
+2025-09-08 07:32:05 [doctor/dashboard.php] Fetched 0 total bookings
+2025-09-08 07:32:05 [doctor/dashboard.php] Debug: Appointment status counts: []
+2025-09-08 07:32:05 [doctor/dashboard.php] Fetched 0 recent appointments
+2025-09-08 07:32:05 [doctor/dashboard.php] Fetched 0 upcoming availability slots
+2025-09-08 07:32:05 [doctor/dashboard.php] Page rendering complete
+2025-09-08 07:33:19 [patient/dashboard.php] Page accessed
+2025-09-08 07:33:19 [patient/dashboard.php] User ID: 8, Role: patient
+2025-09-08 07:33:19 [patient/dashboard.php] Fetched full_name: Faisal
+2025-09-08 07:33:19 [patient/dashboard.php] Fetched 0 booked appointments
+2025-09-08 07:33:19 [patient/dashboard.php] Debug: Appointment status counts: []
+2025-09-08 07:33:19 [patient/dashboard.php] Fetched 0 active prescriptions
+2025-09-08 07:33:19 [patient/dashboard.php] Fetched 0 recent appointments
+2025-09-08 07:33:19 [patient/dashboard.php] Page rendering complete
+2025-09-08 07:34:15 [patient/dashboard.php] Page accessed
+2025-09-08 07:34:15 [patient/dashboard.php] User ID: 4, Role: patient
+2025-09-08 07:34:15 [patient/dashboard.php] Fetched full_name: Aamir Khan
+2025-09-08 07:34:15 [patient/dashboard.php] Fetched 2 booked appointments
+2025-09-08 07:34:15 [patient/dashboard.php] Debug: Appointment status counts: {"":3,"pending":2,"completed":8}
+2025-09-08 07:34:15 [patient/dashboard.php] Fetched 7 active prescriptions
+2025-09-08 07:34:15 [patient/dashboard.php] Fetched 5 recent appointments
+2025-09-08 07:34:15 [patient/dashboard.php] Page rendering complete
+2025-09-08 07:36:44 [patient/dashboard.php] Page accessed
+2025-09-08 07:36:44 [patient/dashboard.php] User ID: 4, Role: patient
+2025-09-08 07:36:44 [patient/dashboard.php] Fetched full_name: Aamir Khan
+2025-09-08 07:36:44 [patient/dashboard.php] Fetched 3 booked appointments
+2025-09-08 07:36:44 [patient/dashboard.php] Debug: Appointment status counts: {"":3,"pending":3,"completed":8}
+2025-09-08 07:36:44 [patient/dashboard.php] Fetched 7 active prescriptions
+2025-09-08 07:36:44 [patient/dashboard.php] Fetched 5 recent appointments
+2025-09-08 07:36:44 [patient/dashboard.php] Page rendering complete
+2025-09-08 07:37:00 [doctor/dashboard.php] Page accessed
+2025-09-08 07:37:00 [doctor/dashboard.php] User ID: 9, Role: doctor
+2025-09-08 07:37:00 [doctor/dashboard.php] Fetched full_name: Dr Aasim Farooq
+2025-09-08 07:37:00 [doctor/dashboard.php] Fetched 0 available slots
+2025-09-08 07:37:00 [doctor/dashboard.php] Fetched 1 total bookings
+2025-09-08 07:37:00 [doctor/dashboard.php] Debug: Appointment status counts: {"pending":1}
+2025-09-08 07:37:00 [doctor/dashboard.php] Fetched 1 recent appointments
+2025-09-08 07:37:00 [doctor/dashboard.php] Fetched 0 upcoming availability slots
+2025-09-08 07:37:00 [doctor/dashboard.php] Page rendering complete
+2025-09-08 07:37:07 [doctor/prescriptions.php] Page accessed
+2025-09-08 07:37:07 [doctor/prescriptions.php] User ID: 9, Role: doctor
+2025-09-08 07:37:07 [doctor/prescriptions.php] Fetched 1 pending appointments
+2025-09-08 07:37:07 [doctor/prescriptions.php] Fetched 1 chemists
+2025-09-08 07:37:07 [doctor/prescriptions.php] Fetched 0 prescriptions
+2025-09-08 07:37:07 [doctor/prescriptions.php] Fetched 0 lab reports
+2025-09-08 07:37:07 [doctor/prescriptions.php] Page rendering complete
+2025-09-08 07:37:30 [doctor/prescriptions.php] Page accessed
+2025-09-08 07:37:30 [doctor/prescriptions.php] User ID: 9, Role: doctor
+2025-09-08 07:37:30 [doctor/prescriptions.php] Fetched 1 pending appointments
+2025-09-08 07:37:30 [doctor/prescriptions.php] Fetched 1 chemists
+2025-09-08 07:37:30 [doctor/prescriptions.php] Fetched 0 prescriptions
+2025-09-08 07:37:30 [doctor/prescriptions.php] Fetched 0 lab reports
+2025-09-08 07:37:30 [doctor/prescriptions.php] Fetched patient_id: 4 for appointment_id: 15
+2025-09-08 07:37:30 [doctor/prescriptions.php] Inserted prescription for appointment_id: 15
+2025-09-08 07:37:30 [doctor/prescriptions.php] Inserted lab report 'CBC' for appointment_id: 15
+2025-09-08 07:37:30 [doctor/prescriptions.php] Updated appointment_id: 15 to status 'completed'
+2025-09-08 07:37:30 [doctor/prescriptions.php] Prescription created successfully for appointment_id: 15, lab report requested: CBC
+2025-09-08 07:37:30 [doctor/prescriptions.php] Page rendering complete
+2025-09-08 07:37:41 [doctor/prescriptions.php] Page accessed
+2025-09-08 07:37:41 [doctor/prescriptions.php] User ID: 9, Role: doctor
+2025-09-08 07:37:41 [doctor/prescriptions.php] Fetched 0 pending appointments
+2025-09-08 07:37:41 [doctor/prescriptions.php] Fetched 1 chemists
+2025-09-08 07:37:41 [doctor/prescriptions.php] Fetched 1 prescriptions
+2025-09-08 07:37:41 [doctor/prescriptions.php] Fetched 1 lab reports
+2025-09-08 07:37:41 [doctor/prescriptions.php] Create prescription failed: Invalid or non-pending appointment ID.
+2025-09-08 07:37:41 [doctor/prescriptions.php] Page rendering complete
+2025-09-08 07:37:53 [doctor/dashboard.php] Page accessed
+2025-09-08 07:37:53 [doctor/dashboard.php] User ID: 9, Role: doctor
+2025-09-08 07:37:53 [doctor/dashboard.php] Fetched full_name: Dr Aasim Farooq
+2025-09-08 07:37:53 [doctor/dashboard.php] Fetched 0 available slots
+2025-09-08 07:37:53 [doctor/dashboard.php] Fetched 1 total bookings
+2025-09-08 07:37:53 [doctor/dashboard.php] Debug: Appointment status counts: {"completed":1}
+2025-09-08 07:37:53 [doctor/dashboard.php] Fetched 1 recent appointments
+2025-09-08 07:37:53 [doctor/dashboard.php] Fetched 0 upcoming availability slots
+2025-09-08 07:37:53 [doctor/dashboard.php] Page rendering complete
+2025-09-08 07:37:55 [doctor/prescriptions.php] Page accessed
+2025-09-08 07:37:55 [doctor/prescriptions.php] User ID: 9, Role: doctor
+2025-09-08 07:37:55 [doctor/prescriptions.php] Fetched 0 pending appointments
+2025-09-08 07:37:55 [doctor/prescriptions.php] Fetched 1 chemists
+2025-09-08 07:37:55 [doctor/prescriptions.php] Fetched 1 prescriptions
+2025-09-08 07:37:55 [doctor/prescriptions.php] Fetched 1 lab reports
+2025-09-08 07:37:55 [doctor/prescriptions.php] Page rendering complete
+2025-09-08 07:39:30 [doctor/prescriptions.php] Page accessed
+2025-09-08 07:39:30 [doctor/prescriptions.php] User ID: 9, Role: doctor
+2025-09-08 07:39:30 [doctor/prescriptions.php] Fetched 0 pending appointments
+2025-09-08 07:39:30 [doctor/prescriptions.php] Fetched 1 chemists
+2025-09-08 07:39:30 [doctor/prescriptions.php] Fetched 1 prescriptions
+2025-09-08 07:39:30 [doctor/prescriptions.php] Fetched 1 lab reports
+2025-09-08 07:39:30 [doctor/prescriptions.php] Page rendering complete
+2025-09-08 07:39:40 [patient/dashboard.php] Page accessed
+2025-09-08 07:39:40 [patient/dashboard.php] User ID: 4, Role: patient
+2025-09-08 07:39:40 [patient/dashboard.php] Fetched full_name: Aamir Khan
+2025-09-08 07:39:40 [patient/dashboard.php] Fetched 2 booked appointments
+2025-09-08 07:39:40 [patient/dashboard.php] Debug: Appointment status counts: {"":3,"pending":2,"completed":9}
+2025-09-08 07:39:40 [patient/dashboard.php] Fetched 8 active prescriptions
+2025-09-08 07:39:40 [patient/dashboard.php] Fetched 5 recent appointments
+2025-09-08 07:39:40 [patient/dashboard.php] Page rendering complete
+2025-09-08 07:40:09 [lab_technician/dashboard.php] Page accessed
+2025-09-08 07:40:09 [lab_technician/dashboard.php] User ID: 6, Role: lab_technician
+2025-09-08 07:40:09 [lab_technician/dashboard.php] Fetched pending_count: 1
+2025-09-08 07:40:09 [lab_technician/dashboard.php] Fetched completed_count: 1
+2025-09-08 07:40:09 [lab_technician/dashboard.php] Page rendering complete
+2025-09-08 07:40:12 [lab_technician/reports.php] Page accessed
+2025-09-08 07:40:12 [lab_technician/reports.php] User ID: 6, Role: lab_technician
+2025-09-08 07:40:12 [lab_technician/reports.php] Fetched 2 patients
+2025-09-08 07:40:12 [lab_technician/reports.php] Fetched 4 reports
+2025-09-08 07:40:12 [lab_technician/reports.php] Page rendering complete
+2025-09-08 07:41:07 [lab_technician/reports.php] Page accessed
+2025-09-08 07:41:07 [lab_technician/reports.php] User ID: 6, Role: lab_technician
+2025-09-08 07:41:07 [lab_technician/reports.php] Fetched 2 patients
+2025-09-08 07:41:07 [lab_technician/reports.php] Added lab report 'CBC,KFT,LFT' for patient_id: 4, appointment_id: 14
+2025-09-08 07:41:07 [lab_technician/reports.php] Fetched 5 reports
+2025-09-08 07:41:07 [lab_technician/reports.php] Page rendering complete
+2025-09-08 07:41:15 [patient/reports.php] Page accessed
+2025-09-08 07:41:15 [patient/reports.php] User ID: 4, Role: patient
+2025-09-08 07:41:15 [patient/reports.php] Fetched 5 lab reports for patient_id: 4
+2025-09-08 07:41:15 [patient/reports.php] Page rendering complete
+2025-09-08 07:41:42 [doctor/dashboard.php] Page accessed
+2025-09-08 07:41:42 [doctor/dashboard.php] User ID: 9, Role: doctor
+2025-09-08 07:41:42 [doctor/dashboard.php] Fetched full_name: Dr Aasim Farooq
+2025-09-08 07:41:42 [doctor/dashboard.php] Fetched 0 available slots
+2025-09-08 07:41:42 [doctor/dashboard.php] Fetched 1 total bookings
+2025-09-08 07:41:42 [doctor/dashboard.php] Debug: Appointment status counts: {"completed":1}
+2025-09-08 07:41:42 [doctor/dashboard.php] Fetched 1 recent appointments
+2025-09-08 07:41:42 [doctor/dashboard.php] Fetched 0 upcoming availability slots
+2025-09-08 07:41:42 [doctor/dashboard.php] Page rendering complete
+2025-09-08 07:41:45 [doctor/prescriptions.php] Page accessed
+2025-09-08 07:41:45 [doctor/prescriptions.php] User ID: 9, Role: doctor
+2025-09-08 07:41:45 [doctor/prescriptions.php] Fetched 0 pending appointments
+2025-09-08 07:41:45 [doctor/prescriptions.php] Fetched 1 chemists
+2025-09-08 07:41:45 [doctor/prescriptions.php] Fetched 1 prescriptions
+2025-09-08 07:41:45 [doctor/prescriptions.php] Fetched 1 lab reports
+2025-09-08 07:41:45 [doctor/prescriptions.php] Page rendering complete
+2025-09-08 07:42:01 [lab_technician/patient_details.php] Page accessed
+2025-09-08 07:42:01 [lab_technician/patient_details.php] Fetching details for patient_id: 4, role: doctor
+2025-09-08 07:42:01 [lab_technician/patient_details.php] Fetched patient details for patient_id: 4
+2025-09-08 07:42:01 [lab_technician/patient_details.php] Page rendering complete
+2025-09-08 07:42:04 [doctor/dashboard.php] Page accessed
+2025-09-08 07:42:04 [doctor/dashboard.php] User ID: 9, Role: doctor
+2025-09-08 07:42:04 [doctor/dashboard.php] Fetched full_name: Dr Aasim Farooq
+2025-09-08 07:42:04 [doctor/dashboard.php] Fetched 0 available slots
+2025-09-08 07:42:04 [doctor/dashboard.php] Fetched 1 total bookings
+2025-09-08 07:42:04 [doctor/dashboard.php] Debug: Appointment status counts: {"completed":1}
+2025-09-08 07:42:04 [doctor/dashboard.php] Fetched 1 recent appointments
+2025-09-08 07:42:04 [doctor/dashboard.php] Fetched 0 upcoming availability slots
+2025-09-08 07:42:04 [doctor/dashboard.php] Page rendering complete
+2025-09-08 07:42:08 [doctor/prescriptions.php] Page accessed
+2025-09-08 07:42:08 [doctor/prescriptions.php] User ID: 9, Role: doctor
+2025-09-08 07:42:08 [doctor/prescriptions.php] Fetched 0 pending appointments
+2025-09-08 07:42:08 [doctor/prescriptions.php] Fetched 1 chemists
+2025-09-08 07:42:08 [doctor/prescriptions.php] Fetched 1 prescriptions
+2025-09-08 07:42:08 [doctor/prescriptions.php] Fetched 1 lab reports
+2025-09-08 07:42:08 [doctor/prescriptions.php] Page rendering complete
+2025-09-08 07:42:13 [lab_technician/patient_details.php] Page accessed
+2025-09-08 07:42:13 [lab_technician/patient_details.php] Fetching details for patient_id: 4, role: doctor
+2025-09-08 07:42:13 [lab_technician/patient_details.php] Fetched patient details for patient_id: 4
+2025-09-08 07:42:13 [lab_technician/patient_details.php] Page rendering complete
+2025-09-08 07:42:17 [doctor/dashboard.php] Page accessed
+2025-09-08 07:42:17 [doctor/dashboard.php] User ID: 9, Role: doctor
+2025-09-08 07:42:17 [doctor/dashboard.php] Fetched full_name: Dr Aasim Farooq
+2025-09-08 07:42:17 [doctor/dashboard.php] Fetched 0 available slots
+2025-09-08 07:42:17 [doctor/dashboard.php] Fetched 1 total bookings
+2025-09-08 07:42:17 [doctor/dashboard.php] Debug: Appointment status counts: {"completed":1}
+2025-09-08 07:42:17 [doctor/dashboard.php] Fetched 1 recent appointments
+2025-09-08 07:42:17 [doctor/dashboard.php] Fetched 0 upcoming availability slots
+2025-09-08 07:42:17 [doctor/dashboard.php] Page rendering complete
+2025-09-08 07:42:24 [doctor/prescriptions.php] Page accessed
+2025-09-08 07:42:24 [doctor/prescriptions.php] User ID: 9, Role: doctor
+2025-09-08 07:42:24 [doctor/prescriptions.php] Fetched 0 pending appointments
+2025-09-08 07:42:24 [doctor/prescriptions.php] Fetched 1 chemists
+2025-09-08 07:42:24 [doctor/prescriptions.php] Fetched 1 prescriptions
+2025-09-08 07:42:24 [doctor/prescriptions.php] Fetched 1 lab reports
+2025-09-08 07:42:24 [doctor/prescriptions.php] Page rendering complete
+2025-09-08 07:42:31 [doctor/dashboard.php] Page accessed
+2025-09-08 07:42:31 [doctor/dashboard.php] User ID: 9, Role: doctor
+2025-09-08 07:42:31 [doctor/dashboard.php] Fetched full_name: Dr Aasim Farooq
+2025-09-08 07:42:31 [doctor/dashboard.php] Fetched 0 available slots
+2025-09-08 07:42:31 [doctor/dashboard.php] Fetched 1 total bookings
+2025-09-08 07:42:31 [doctor/dashboard.php] Debug: Appointment status counts: {"completed":1}
+2025-09-08 07:42:31 [doctor/dashboard.php] Fetched 1 recent appointments
+2025-09-08 07:42:31 [doctor/dashboard.php] Fetched 0 upcoming availability slots
+2025-09-08 07:42:31 [doctor/dashboard.php] Page rendering complete
+2025-09-08 07:42:43 [doctor/dashboard.php] Page accessed
+2025-09-08 07:42:43 [doctor/dashboard.php] User ID: 9, Role: doctor
+2025-09-08 07:42:43 [doctor/dashboard.php] Fetched full_name: Dr Aasim Farooq
+2025-09-08 07:42:43 [doctor/dashboard.php] Fetched 0 available slots
+2025-09-08 07:42:43 [doctor/dashboard.php] Fetched 1 total bookings
+2025-09-08 07:42:43 [doctor/dashboard.php] Debug: Appointment status counts: {"completed":1}
+2025-09-08 07:42:43 [doctor/dashboard.php] Fetched 1 recent appointments
+2025-09-08 07:42:43 [doctor/dashboard.php] Fetched 0 upcoming availability slots
+2025-09-08 07:42:43 [doctor/dashboard.php] Page rendering complete
+2025-09-08 07:42:50 [doctor/prescriptions.php] Page accessed
+2025-09-08 07:42:50 [doctor/prescriptions.php] User ID: 9, Role: doctor
+2025-09-08 07:42:50 [doctor/prescriptions.php] Fetched 0 pending appointments
+2025-09-08 07:42:50 [doctor/prescriptions.php] Fetched 1 chemists
+2025-09-08 07:42:50 [doctor/prescriptions.php] Fetched 1 prescriptions
+2025-09-08 07:42:50 [doctor/prescriptions.php] Fetched 1 lab reports
+2025-09-08 07:42:50 [doctor/prescriptions.php] Page rendering complete
+2025-09-08 07:42:58 [lab_technician/patient_details.php] Page accessed
+2025-09-08 07:42:58 [lab_technician/patient_details.php] Fetching details for patient_id: 4, role: doctor
+2025-09-08 07:42:58 [lab_technician/patient_details.php] Fetched patient details for patient_id: 4
+2025-09-08 07:42:58 [lab_technician/patient_details.php] Page rendering complete
+2025-09-08 07:43:01 [doctor/dashboard.php] Page accessed
+2025-09-08 07:43:01 [doctor/dashboard.php] User ID: 9, Role: doctor
+2025-09-08 07:43:01 [doctor/dashboard.php] Fetched full_name: Dr Aasim Farooq
+2025-09-08 07:43:01 [doctor/dashboard.php] Fetched 0 available slots
+2025-09-08 07:43:01 [doctor/dashboard.php] Fetched 1 total bookings
+2025-09-08 07:43:01 [doctor/dashboard.php] Debug: Appointment status counts: {"completed":1}
+2025-09-08 07:43:01 [doctor/dashboard.php] Fetched 1 recent appointments
+2025-09-08 07:43:01 [doctor/dashboard.php] Fetched 0 upcoming availability slots
+2025-09-08 07:43:01 [doctor/dashboard.php] Page rendering complete
+2025-09-08 07:43:08 [doctor/prescriptions.php] Page accessed
+2025-09-08 07:43:08 [doctor/prescriptions.php] User ID: 9, Role: doctor
+2025-09-08 07:43:08 [doctor/prescriptions.php] Fetched 0 pending appointments
+2025-09-08 07:43:08 [doctor/prescriptions.php] Fetched 1 chemists
+2025-09-08 07:43:08 [doctor/prescriptions.php] Fetched 1 prescriptions
+2025-09-08 07:43:08 [doctor/prescriptions.php] Fetched 1 lab reports
+2025-09-08 07:43:08 [doctor/prescriptions.php] Page rendering complete
+2025-09-08 08:12:29 [admin/dashboard.php] Page accessed
+2025-09-08 08:12:29 [admin/dashboard.php] User ID: 1, Role: admin
+2025-09-08 08:12:29 [admin/dashboard.php] Fetched full_name: Admin User
+2025-09-08 08:12:30 [admin/dashboard.php] Fetched Razorpay data: totalRevenue=₹4055, successfulPayments=7
+2025-09-08 08:12:30 [admin/dashboard.php] Fetched total_users: 9
+2025-09-08 08:12:30 [admin/dashboard.php] Fetched total_doctors: 3
+2025-09-08 08:12:30 [admin/dashboard.php] Fetched total_patients: 2
+2025-09-08 08:12:30 [admin/dashboard.php] Fetched total_appointments: 2
+2025-09-08 08:12:30 [admin/dashboard.php] Debug: Appointment status counts: {"":"3","pending":"2","completed":"9"}
+2025-09-08 08:12:30 [admin/dashboard.php] Fetched total_all_appointments: 14
+2025-09-08 08:12:30 [admin/dashboard.php] Fetched 5 recent appointments
+2025-09-08 08:12:30 [admin/dashboard.php] Page rendering complete
+2025-09-08 08:17:42 [doctor/register.php] Page accessed
+2025-09-08 08:17:42 [doctor/register.php] Page rendering complete
+2025-09-08 08:23:48 [doctor/dashboard.php] Page accessed
+2025-09-08 08:23:48 [doctor/dashboard.php] User ID: 2, Role: doctor
+2025-09-08 08:23:48 [doctor/dashboard.php] Fetched full_name: Dr. Sarah Khan
+2025-09-08 08:23:48 [doctor/dashboard.php] Fetched 1 available slots
+2025-09-08 08:23:48 [doctor/dashboard.php] Fetched 12 total bookings
+2025-09-08 08:23:48 [doctor/dashboard.php] Debug: Appointment status counts: {"":3,"pending":2,"completed":7}
+2025-09-08 08:23:48 [doctor/dashboard.php] Fetched 5 recent appointments
+2025-09-08 08:23:48 [doctor/dashboard.php] Fetched 0 upcoming availability slots
+2025-09-08 08:23:48 [doctor/dashboard.php] Page rendering complete
+2025-09-08 08:27:37 [doctor/prescriptions.php] Page accessed
+2025-09-08 08:27:37 [doctor/prescriptions.php] User ID: 2, Role: doctor
+2025-09-08 08:27:37 [doctor/prescriptions.php] Fetched 3 pending appointments
+2025-09-08 08:27:37 [doctor/prescriptions.php] Fetched 1 chemists
+2025-09-08 08:27:37 [doctor/prescriptions.php] Fetched 7 prescriptions
+2025-09-08 08:27:37 [doctor/prescriptions.php] Fetched 4 lab reports
+2025-09-08 08:27:37 [doctor/prescriptions.php] Page rendering complete
+2025-09-08 08:27:57 [patient/dashboard.php] Page accessed
+2025-09-08 08:27:57 [patient/dashboard.php] User ID: 4, Role: patient
+2025-09-08 08:27:57 [patient/dashboard.php] Fetched full_name: Aamir Khan
+2025-09-08 08:27:57 [patient/dashboard.php] Fetched 3 booked appointments
+2025-09-08 08:27:57 [patient/dashboard.php] Debug: Appointment status counts: {"":3,"pending":3,"completed":9}
+2025-09-08 08:27:57 [patient/dashboard.php] Fetched 8 active prescriptions
+2025-09-08 08:27:57 [patient/dashboard.php] Fetched 5 recent appointments
+2025-09-08 08:27:57 [patient/dashboard.php] Page rendering complete
+2025-09-08 08:32:43 [admin/dashboard.php] Page accessed
+2025-09-08 08:32:43 [admin/dashboard.php] User ID: 1, Role: admin
+2025-09-08 08:32:43 [admin/dashboard.php] Fetched full_name: Admin User
+2025-09-08 08:32:44 [admin/dashboard.php] Fetched Razorpay data: totalRevenue=₹1000, successfulPayments=2
+2025-09-08 08:32:44 [admin/dashboard.php] Fetched total_users: 9
+2025-09-08 08:32:44 [admin/dashboard.php] Fetched total_doctors: 3
+2025-09-08 08:32:44 [admin/dashboard.php] Fetched total_patients: 2
+2025-09-08 08:32:44 [admin/dashboard.php] Fetched total_appointments: 5
+2025-09-08 08:32:44 [admin/dashboard.php] Debug: Appointment status counts: {"":"3","pending":"5","completed":"9"}
+2025-09-08 08:32:44 [admin/dashboard.php] Fetched total_all_appointments: 17
+2025-09-08 08:32:44 [admin/dashboard.php] Fetched 5 recent appointments
+2025-09-08 08:32:44 [admin/dashboard.php] Page rendering complete
+2025-09-08 08:36:48 [admin/dashboard.php] Page accessed
+2025-09-08 08:36:48 [admin/dashboard.php] User ID: 1, Role: admin
+2025-09-08 08:36:48 [admin/dashboard.php] Fetched full_name: Admin User
+2025-09-08 08:36:49 [admin/dashboard.php] Fetched Razorpay data: totalRevenue=₹1000, successfulPayments=2
+2025-09-08 08:36:49 [admin/dashboard.php] Fetched total_users: 9
+2025-09-08 08:36:49 [admin/dashboard.php] Fetched total_doctors: 3
+2025-09-08 08:36:49 [admin/dashboard.php] Fetched total_patients: 2
+2025-09-08 08:36:49 [admin/dashboard.php] Fetched total_appointments: 5
+2025-09-08 08:36:49 [admin/dashboard.php] Debug: Appointment status counts: {"":"3","pending":"5","completed":"9"}
+2025-09-08 08:36:49 [admin/dashboard.php] Fetched total_all_appointments: 17
+2025-09-08 08:36:49 [admin/dashboard.php] Fetched 5 recent appointments
+2025-09-08 08:36:49 [admin/dashboard.php] Page rendering complete
+2025-09-08 08:36:49 [admin/dashboard.php] Page accessed
+2025-09-08 08:36:49 [admin/dashboard.php] User ID: 1, Role: admin
+2025-09-08 08:36:49 [admin/dashboard.php] Fetched full_name: Admin User
+2025-09-08 08:36:50 [admin/dashboard.php] Fetched Razorpay data: totalRevenue=₹1000, successfulPayments=2
+2025-09-08 08:36:50 [admin/dashboard.php] Fetched total_users: 9
+2025-09-08 08:36:50 [admin/dashboard.php] Fetched total_doctors: 3
+2025-09-08 08:36:50 [admin/dashboard.php] Fetched total_patients: 2
+2025-09-08 08:36:50 [admin/dashboard.php] Fetched total_appointments: 5
+2025-09-08 08:36:50 [admin/dashboard.php] Debug: Appointment status counts: {"":"3","pending":"5","completed":"9"}
+2025-09-08 08:36:50 [admin/dashboard.php] Fetched total_all_appointments: 17
+2025-09-08 08:36:50 [admin/dashboard.php] Fetched 5 recent appointments
+2025-09-08 08:36:50 [admin/dashboard.php] Page rendering complete
+2025-09-08 08:43:53 [admin/dashboard.php] Page accessed
+2025-09-08 08:43:53 [admin/dashboard.php] User ID: 1, Role: admin
+2025-09-08 08:43:53 [admin/dashboard.php] Fetched full_name: Admin User
+2025-09-08 08:43:53 [admin/dashboard.php] Fetched Razorpay data: totalRevenue=₹1000, successfulPayments=2
+2025-09-08 08:43:53 [admin/dashboard.php] Fetched total_users: 9
+2025-09-08 08:43:53 [admin/dashboard.php] Fetched total_doctors: 3
+2025-09-08 08:43:53 [admin/dashboard.php] Fetched total_patients: 2
+2025-09-08 08:43:53 [admin/dashboard.php] Fetched total_appointments: 6
+2025-09-08 08:43:53 [admin/dashboard.php] Debug: Appointment status counts: {"pending":"6","completed":"11"}
+2025-09-08 08:43:53 [admin/dashboard.php] Fetched total_all_appointments: 17
+2025-09-08 08:43:53 [admin/dashboard.php] Fetched 5 recent appointments
+2025-09-08 08:43:53 [admin/dashboard.php] Page rendering complete
+2025-09-08 08:43:57 [admin/appointments.php] Page accessed
+2025-09-08 08:43:57 [admin/appointments.php] Fetched 17 appointments
+2025-09-08 08:43:57 [admin/appointments.php] Page rendering complete
+2025-09-08 08:44:01 [admin/dashboard.php] Page accessed
+2025-09-08 08:44:01 [admin/dashboard.php] User ID: 1, Role: admin
+2025-09-08 08:44:01 [admin/dashboard.php] Fetched full_name: Admin User
+2025-09-08 08:44:03 [admin/dashboard.php] Fetched Razorpay data: totalRevenue=₹1000, successfulPayments=2
+2025-09-08 08:44:03 [admin/dashboard.php] Fetched total_users: 9
+2025-09-08 08:44:03 [admin/dashboard.php] Fetched total_doctors: 3
+2025-09-08 08:44:03 [admin/dashboard.php] Fetched total_patients: 2
+2025-09-08 08:44:03 [admin/dashboard.php] Fetched total_appointments: 6
+2025-09-08 08:44:03 [admin/dashboard.php] Debug: Appointment status counts: {"pending":"6","completed":"11"}
+2025-09-08 08:44:03 [admin/dashboard.php] Fetched total_all_appointments: 17
+2025-09-08 08:44:03 [admin/dashboard.php] Fetched 5 recent appointments
+2025-09-08 08:44:03 [admin/dashboard.php] Page rendering complete
+2025-09-08 08:58:45 [admin/dashboard.php] Page accessed
+2025-09-08 08:58:45 [admin/dashboard.php] User ID: 1, Role: admin
+2025-09-08 08:58:45 [admin/dashboard.php] Fetched full_name: Admin User
+2025-09-08 08:58:46 [admin/dashboard.php] Fetched Razorpay data: totalRevenue=₹1000, successfulPayments=2
+2025-09-08 08:58:46 [admin/dashboard.php] Fetched total_users: 9
+2025-09-08 08:58:46 [admin/dashboard.php] Fetched total_doctors: 3
+2025-09-08 08:58:46 [admin/dashboard.php] Fetched total_patients: 2
+2025-09-08 08:58:46 [admin/dashboard.php] Fetched total_appointments: 6
+2025-09-08 08:58:46 [admin/dashboard.php] Debug: Appointment status counts: {"pending":"6","completed":"11"}
+2025-09-08 08:58:46 [admin/dashboard.php] Fetched total_all_appointments: 17
+2025-09-08 08:58:46 [admin/dashboard.php] Fetched 5 recent appointments
+2025-09-08 08:58:46 [admin/dashboard.php] Page rendering complete
+2025-09-08 08:59:02 [patient/dashboard.php] Page accessed
+2025-09-08 08:59:02 [patient/dashboard.php] User ID: 4, Role: patient
+2025-09-08 08:59:02 [patient/dashboard.php] Fetched full_name: Aamir Khan
+2025-09-08 08:59:02 [patient/dashboard.php] Fetched 6 booked appointments
+2025-09-08 08:59:02 [patient/dashboard.php] Debug: Appointment status counts: {"pending":6,"completed":11}
+2025-09-08 08:59:02 [patient/dashboard.php] Fetched 0 active prescriptions
+2025-09-08 08:59:02 [patient/dashboard.php] Fetched 5 recent appointments
+2025-09-08 08:59:02 [patient/dashboard.php] Page rendering complete
+2025-09-08 08:59:32 [doctor/dashboard.php] Page accessed
+2025-09-08 08:59:32 [doctor/dashboard.php] User ID: 2, Role: doctor
+2025-09-08 08:59:32 [doctor/dashboard.php] Fetched full_name: Dr. Sarah Khan
+2025-09-08 08:59:32 [doctor/dashboard.php] Fetched 1 available slots
+2025-09-08 08:59:32 [doctor/dashboard.php] Fetched 15 total bookings
+2025-09-08 08:59:32 [doctor/dashboard.php] Debug: Appointment status counts: {"pending":6,"completed":9}
+2025-09-08 08:59:32 [doctor/dashboard.php] Fetched 5 recent appointments
+2025-09-08 08:59:32 [doctor/dashboard.php] Fetched 0 upcoming availability slots
+2025-09-08 08:59:32 [doctor/dashboard.php] Page rendering complete
+2025-09-10 19:36:28 [patient/dashboard.php] Page accessed
+2025-09-10 19:36:28 [patient/dashboard.php] User ID: 10, Role: patient
+2025-09-10 19:36:28 [patient/dashboard.php] Fetched full_name: dawood
+2025-09-10 19:36:28 [patient/dashboard.php] Fetched 0 booked appointments
+2025-09-10 19:36:28 [patient/dashboard.php] Debug: Appointment status counts: []
+2025-09-10 19:36:28 [patient/dashboard.php] Fetched 0 active prescriptions
+2025-09-10 19:36:28 [patient/dashboard.php] Fetched 0 recent appointments
+2025-09-10 19:36:28 [patient/dashboard.php] Page rendering complete
+2025-09-10 19:37:59 [doctor/dashboard.php] Page accessed
+2025-09-10 19:37:59 [doctor/dashboard.php] User ID: 2, Role: doctor
+2025-09-10 19:37:59 [doctor/dashboard.php] Fetched full_name: Dr. Sarah Khan
+2025-09-10 19:37:59 [doctor/dashboard.php] Fetched 1 available slots
+2025-09-10 19:37:59 [doctor/dashboard.php] Fetched 16 total bookings
+2025-09-10 19:37:59 [doctor/dashboard.php] Debug: Appointment status counts: {"pending":7,"completed":9}
+2025-09-10 19:37:59 [doctor/dashboard.php] Fetched 5 recent appointments
+2025-09-10 19:37:59 [doctor/dashboard.php] Fetched 0 upcoming availability slots
+2025-09-10 19:37:59 [doctor/dashboard.php] Page rendering complete
+2025-09-10 19:42:13 [patient/dashboard.php] Page accessed
+2025-09-10 19:42:13 [patient/dashboard.php] User ID: 10, Role: patient
+2025-09-10 19:42:13 [patient/dashboard.php] Fetched full_name: dawood
+2025-09-10 19:42:13 [patient/dashboard.php] Fetched 0 booked appointments
+2025-09-10 19:42:13 [patient/dashboard.php] Debug: Appointment status counts: []
+2025-09-10 19:42:13 [patient/dashboard.php] Fetched 0 active prescriptions
+2025-09-10 19:42:13 [patient/dashboard.php] Fetched 0 recent appointments
+2025-09-10 19:42:13 [patient/dashboard.php] Page rendering complete
+2025-09-10 19:44:14 [doctor/dashboard.php] Page accessed
+2025-09-10 19:44:14 [doctor/dashboard.php] User ID: 2, Role: doctor
+2025-09-10 19:44:14 [doctor/dashboard.php] Fetched full_name: Dr. Sarah Khan
+2025-09-10 19:44:14 [doctor/dashboard.php] Fetched 2 available slots
+2025-09-10 19:44:14 [doctor/dashboard.php] Fetched 16 total bookings
+2025-09-10 19:44:14 [doctor/dashboard.php] Debug: Appointment status counts: {"pending":7,"completed":9}
+2025-09-10 19:44:14 [doctor/dashboard.php] Fetched 5 recent appointments
+2025-09-10 19:44:14 [doctor/dashboard.php] Fetched 1 upcoming availability slots
+2025-09-10 19:44:14 [doctor/dashboard.php] Page rendering complete
+2025-09-10 19:45:04 [patient/dashboard.php] Page accessed
+2025-09-10 19:45:04 [patient/dashboard.php] User ID: 10, Role: patient
+2025-09-10 19:45:04 [patient/dashboard.php] Fetched full_name: dawood
+2025-09-10 19:45:04 [patient/dashboard.php] Fetched 0 booked appointments
+2025-09-10 19:45:04 [patient/dashboard.php] Debug: Appointment status counts: []
+2025-09-10 19:45:04 [patient/dashboard.php] Fetched 0 active prescriptions
+2025-09-10 19:45:04 [patient/dashboard.php] Fetched 0 recent appointments
+2025-09-10 19:45:04 [patient/dashboard.php] Page rendering complete
+2025-09-10 19:46:01 [patient/dashboard.php] Page accessed
+2025-09-10 19:46:01 [patient/dashboard.php] Not logged in, redirecting to patient/login.php
+2025-09-10 19:46:13 [patient/dashboard.php] Page accessed
+2025-09-10 19:46:13 [patient/dashboard.php] User ID: 10, Role: patient
+2025-09-10 19:46:13 [patient/dashboard.php] Fetched full_name: dawood
+2025-09-10 19:46:13 [patient/dashboard.php] Fetched 0 booked appointments
+2025-09-10 19:46:13 [patient/dashboard.php] Debug: Appointment status counts: []
+2025-09-10 19:46:13 [patient/dashboard.php] Fetched 0 active prescriptions
+2025-09-10 19:46:13 [patient/dashboard.php] Fetched 0 recent appointments
+2025-09-10 19:46:13 [patient/dashboard.php] Page rendering complete
+2025-09-10 19:46:21 [patient/reports.php] Page accessed
+2025-09-10 19:46:21 [patient/reports.php] User ID: 10, Role: patient
+2025-09-10 19:46:21 [patient/reports.php] Fetched 0 lab reports for patient_id: 10
+2025-09-10 19:46:21 [patient/reports.php] Page rendering complete
+2025-09-10 19:46:44 [patient/dashboard.php] Page accessed
+2025-09-10 19:46:44 [patient/dashboard.php] User ID: 10, Role: patient
+2025-09-10 19:46:44 [patient/dashboard.php] Fetched full_name: dawood
+2025-09-10 19:46:44 [patient/dashboard.php] Fetched 0 booked appointments
+2025-09-10 19:46:44 [patient/dashboard.php] Debug: Appointment status counts: []
+2025-09-10 19:46:44 [patient/dashboard.php] Fetched 0 active prescriptions
+2025-09-10 19:46:44 [patient/dashboard.php] Fetched 0 recent appointments
+2025-09-10 19:46:44 [patient/dashboard.php] Page rendering complete
+2025-09-10 19:48:40 [patient/dashboard.php] Page accessed
+2025-09-10 19:48:40 [patient/dashboard.php] User ID: 10, Role: patient
+2025-09-10 19:48:40 [patient/dashboard.php] Fetched full_name: dawood
+2025-09-10 19:48:40 [patient/dashboard.php] Fetched 1 booked appointments
+2025-09-10 19:48:40 [patient/dashboard.php] Debug: Appointment status counts: {"pending":1}
+2025-09-10 19:48:40 [patient/dashboard.php] Fetched 0 active prescriptions
+2025-09-10 19:48:40 [patient/dashboard.php] Fetched 1 recent appointments
+2025-09-10 19:48:40 [patient/dashboard.php] Page rendering complete
+2025-09-10 19:48:46 [patient/dashboard.php] Page accessed
+2025-09-10 19:48:46 [patient/dashboard.php] User ID: 10, Role: patient
+2025-09-10 19:48:46 [patient/dashboard.php] Fetched full_name: dawood
+2025-09-10 19:48:46 [patient/dashboard.php] Fetched 1 booked appointments
+2025-09-10 19:48:46 [patient/dashboard.php] Debug: Appointment status counts: {"pending":1}
+2025-09-10 19:48:46 [patient/dashboard.php] Fetched 0 active prescriptions
+2025-09-10 19:48:46 [patient/dashboard.php] Fetched 1 recent appointments
+2025-09-10 19:48:46 [patient/dashboard.php] Page rendering complete
+2025-09-10 19:48:52 [patient/dashboard.php] Page accessed
+2025-09-10 19:48:52 [patient/dashboard.php] User ID: 10, Role: patient
+2025-09-10 19:48:52 [patient/dashboard.php] Fetched full_name: dawood
+2025-09-10 19:48:52 [patient/dashboard.php] Fetched 1 booked appointments
+2025-09-10 19:48:52 [patient/dashboard.php] Debug: Appointment status counts: {"pending":1}
+2025-09-10 19:48:52 [patient/dashboard.php] Fetched 0 active prescriptions
+2025-09-10 19:48:52 [patient/dashboard.php] Fetched 1 recent appointments
+2025-09-10 19:48:52 [patient/dashboard.php] Page rendering complete
+2025-09-10 19:49:10 [doctor/dashboard.php] Page accessed
+2025-09-10 19:49:10 [doctor/dashboard.php] User ID: 2, Role: doctor
+2025-09-10 19:49:10 [doctor/dashboard.php] Fetched full_name: Dr. Sarah Khan
+2025-09-10 19:49:10 [doctor/dashboard.php] Fetched 2 available slots
+2025-09-10 19:49:10 [doctor/dashboard.php] Fetched 17 total bookings
+2025-09-10 19:49:10 [doctor/dashboard.php] Debug: Appointment status counts: {"pending":8,"completed":9}
+2025-09-10 19:49:10 [doctor/dashboard.php] Fetched 5 recent appointments
+2025-09-10 19:49:10 [doctor/dashboard.php] Fetched 1 upcoming availability slots
+2025-09-10 19:49:10 [doctor/dashboard.php] Page rendering complete
+2025-09-10 19:49:35 [doctor/prescriptions.php] Page accessed
+2025-09-10 19:49:35 [doctor/prescriptions.php] User ID: 2, Role: doctor
+2025-09-10 19:49:35 [doctor/prescriptions.php] Fetched 8 pending appointments
+2025-09-10 19:49:35 [doctor/prescriptions.php] Fetched 1 chemists
+2025-09-10 19:49:35 [doctor/prescriptions.php] Fetched 0 prescriptions
+2025-09-10 19:49:35 [doctor/prescriptions.php] Fetched 0 lab reports
+2025-09-10 19:49:35 [doctor/prescriptions.php] Page rendering complete
+2025-09-10 19:50:08 [doctor/prescriptions.php] Page accessed
+2025-09-10 19:50:08 [doctor/prescriptions.php] User ID: 2, Role: doctor
+2025-09-10 19:50:08 [doctor/prescriptions.php] Fetched 8 pending appointments
+2025-09-10 19:50:08 [doctor/prescriptions.php] Fetched 1 chemists
+2025-09-10 19:50:08 [doctor/prescriptions.php] Fetched 0 prescriptions
+2025-09-10 19:50:08 [doctor/prescriptions.php] Fetched 0 lab reports
+2025-09-10 19:50:08 [doctor/prescriptions.php] Fetched patient_id: 10 for appointment_id: 20
+2025-09-10 19:50:08 [doctor/prescriptions.php] Inserted prescription for appointment_id: 20
+2025-09-10 19:50:08 [doctor/prescriptions.php] Updated appointment_id: 20 to status 'completed'
+2025-09-10 19:50:08 [doctor/prescriptions.php] Prescription created successfully for appointment_id: 20
+2025-09-10 19:50:08 [doctor/prescriptions.php] Page rendering complete
+2025-09-10 19:50:16 [doctor/prescriptions.php] Page accessed
+2025-09-10 19:50:16 [doctor/prescriptions.php] User ID: 2, Role: doctor
+2025-09-10 19:50:16 [doctor/prescriptions.php] Fetched 7 pending appointments
+2025-09-10 19:50:16 [doctor/prescriptions.php] Fetched 1 chemists
+2025-09-10 19:50:16 [doctor/prescriptions.php] Fetched 1 prescriptions
+2025-09-10 19:50:16 [doctor/prescriptions.php] Fetched 0 lab reports
+2025-09-10 19:50:16 [doctor/prescriptions.php] Page rendering complete
+2025-09-10 19:50:31 [patient/dashboard.php] Page accessed
+2025-09-10 19:50:31 [patient/dashboard.php] User ID: 2, Role: doctor
+2025-09-10 19:50:31 [patient/dashboard.php] Invalid role (doctor), redirecting to index.php
+2025-09-10 19:50:46 [patient/dashboard.php] Page accessed
+2025-09-10 19:50:46 [patient/dashboard.php] User ID: 10, Role: patient
+2025-09-10 19:50:46 [patient/dashboard.php] Fetched full_name: dawood
+2025-09-10 19:50:46 [patient/dashboard.php] Fetched 0 booked appointments
+2025-09-10 19:50:46 [patient/dashboard.php] Debug: Appointment status counts: {"completed":1}
+2025-09-10 19:50:46 [patient/dashboard.php] Fetched 1 active prescriptions
+2025-09-10 19:50:46 [patient/dashboard.php] Fetched 1 recent appointments
+2025-09-10 19:50:46 [patient/dashboard.php] Page rendering complete
+2025-09-10 19:52:14 [doctor/prescriptions.php] Page accessed
+2025-09-10 19:52:14 [doctor/prescriptions.php] User ID: 10, Role: patient
+2025-09-10 19:52:14 [doctor/prescriptions.php] Invalid role (patient), redirecting to index.php
+2025-09-10 19:52:25 [doctor/dashboard.php] Page accessed
+2025-09-10 19:52:25 [doctor/dashboard.php] User ID: 2, Role: doctor
+2025-09-10 19:52:25 [doctor/dashboard.php] Fetched full_name: Dr. Sarah Khan
+2025-09-10 19:52:25 [doctor/dashboard.php] Fetched 1 available slots
+2025-09-10 19:52:25 [doctor/dashboard.php] Fetched 18 total bookings
+2025-09-10 19:52:25 [doctor/dashboard.php] Debug: Appointment status counts: {"pending":8,"completed":10}
+2025-09-10 19:52:25 [doctor/dashboard.php] Fetched 5 recent appointments
+2025-09-10 19:52:25 [doctor/dashboard.php] Fetched 0 upcoming availability slots
+2025-09-10 19:52:25 [doctor/dashboard.php] Page rendering complete
+2025-09-10 19:52:31 [doctor/prescriptions.php] Page accessed
+2025-09-10 19:52:31 [doctor/prescriptions.php] User ID: 2, Role: doctor
+2025-09-10 19:52:31 [doctor/prescriptions.php] Fetched 8 pending appointments
+2025-09-10 19:52:31 [doctor/prescriptions.php] Fetched 1 chemists
+2025-09-10 19:52:31 [doctor/prescriptions.php] Fetched 1 prescriptions
+2025-09-10 19:52:31 [doctor/prescriptions.php] Fetched 0 lab reports
+2025-09-10 19:52:31 [doctor/prescriptions.php] Page rendering complete
+2025-09-10 19:53:56 [doctor/prescriptions.php] Page accessed
+2025-09-10 19:53:56 [doctor/prescriptions.php] User ID: 2, Role: doctor
+2025-09-10 19:53:56 [doctor/prescriptions.php] Fetched 8 pending appointments
+2025-09-10 19:53:56 [doctor/prescriptions.php] Fetched 1 chemists
+2025-09-10 19:53:56 [doctor/prescriptions.php] Fetched 1 prescriptions
+2025-09-10 19:53:56 [doctor/prescriptions.php] Fetched 0 lab reports
+2025-09-10 19:53:56 [doctor/prescriptions.php] Fetched patient_id: 10 for appointment_id: 21
+2025-09-10 19:53:56 [doctor/prescriptions.php] Inserted prescription for appointment_id: 21
+2025-09-10 19:53:56 [doctor/prescriptions.php] Inserted lab report 'CBC' for appointment_id: 21
+2025-09-10 19:53:56 [doctor/prescriptions.php] Updated appointment_id: 21 to status 'completed'
+2025-09-10 19:53:56 [doctor/prescriptions.php] Prescription created successfully for appointment_id: 21, lab report requested: CBC
+2025-09-10 19:53:56 [doctor/prescriptions.php] Page rendering complete
+2025-09-10 19:54:11 [patient/dashboard.php] Page accessed
+2025-09-10 19:54:11 [patient/dashboard.php] User ID: 10, Role: patient
+2025-09-10 19:54:11 [patient/dashboard.php] Fetched full_name: dawood
+2025-09-10 19:54:11 [patient/dashboard.php] Fetched 0 booked appointments
+2025-09-10 19:54:11 [patient/dashboard.php] Debug: Appointment status counts: {"completed":2}
+2025-09-10 19:54:11 [patient/dashboard.php] Fetched 2 active prescriptions
+2025-09-10 19:54:11 [patient/dashboard.php] Fetched 2 recent appointments
+2025-09-10 19:54:11 [patient/dashboard.php] Page rendering complete
+2025-09-10 19:55:53 [patient/dashboard.php] Page accessed
+2025-09-10 19:55:53 [patient/dashboard.php] User ID: 10, Role: patient
+2025-09-10 19:55:53 [patient/dashboard.php] Fetched full_name: dawood
+2025-09-10 19:55:53 [patient/dashboard.php] Fetched 0 booked appointments
+2025-09-10 19:55:53 [patient/dashboard.php] Debug: Appointment status counts: {"completed":2}
+2025-09-10 19:55:53 [patient/dashboard.php] Fetched 2 active prescriptions
+2025-09-10 19:55:53 [patient/dashboard.php] Fetched 2 recent appointments
+2025-09-10 19:55:53 [patient/dashboard.php] Page rendering complete
+2025-09-10 19:56:08 [patient/reports.php] Page accessed
+2025-09-10 19:56:08 [patient/reports.php] User ID: 10, Role: patient
+2025-09-10 19:56:08 [patient/reports.php] Fetched 1 lab reports for patient_id: 10
+2025-09-10 19:56:08 [patient/reports.php] Page rendering complete
+2025-09-10 19:56:45 [lab_technician/dashboard.php] Page accessed
+2025-09-10 19:56:45 [lab_technician/dashboard.php] User ID: 6, Role: lab_technician
+2025-09-10 19:56:45 [lab_technician/dashboard.php] Fetched pending_count: 0
+2025-09-10 19:56:45 [lab_technician/dashboard.php] Fetched completed_count: 0
+2025-09-10 19:56:45 [lab_technician/dashboard.php] Page rendering complete
+2025-09-10 19:56:48 [lab_technician/reports.php] Page accessed
+2025-09-10 19:56:48 [lab_technician/reports.php] User ID: 6, Role: lab_technician
+2025-09-10 19:56:48 [lab_technician/reports.php] Fetched 3 patients
+2025-09-10 19:56:48 [lab_technician/reports.php] Fetched 1 reports
+2025-09-10 19:56:48 [lab_technician/reports.php] Page rendering complete
+2025-09-10 19:56:55 [lab_technician/dashboard.php] Page accessed
+2025-09-10 19:56:55 [lab_technician/dashboard.php] User ID: 6, Role: lab_technician
+2025-09-10 19:56:55 [lab_technician/dashboard.php] Fetched pending_count: 0
+2025-09-10 19:56:55 [lab_technician/dashboard.php] Fetched completed_count: 0
+2025-09-10 19:56:55 [lab_technician/dashboard.php] Page rendering complete
+2025-09-10 19:56:56 [lab_technician/reports.php] Page accessed
+2025-09-10 19:56:56 [lab_technician/reports.php] User ID: 6, Role: lab_technician
+2025-09-10 19:56:56 [lab_technician/reports.php] Fetched 3 patients
+2025-09-10 19:56:56 [lab_technician/reports.php] Fetched 1 reports
+2025-09-10 19:56:56 [lab_technician/reports.php] Page rendering complete
+2025-09-10 19:57:05 [lab_technician/patient_details.php] Page accessed
+2025-09-10 19:57:05 [lab_technician/patient_details.php] Fetching details for patient_id: 10, role: lab_technician
+2025-09-10 19:57:05 [lab_technician/patient_details.php] Fetched patient details for patient_id: 10
+2025-09-10 19:57:05 [lab_technician/patient_details.php] Page rendering complete
+2025-09-10 19:57:17 [lab_technician/reports.php] Page accessed
+2025-09-10 19:57:17 [lab_technician/reports.php] User ID: 6, Role: lab_technician
+2025-09-10 19:57:17 [lab_technician/reports.php] Fetched 3 patients
+2025-09-10 19:57:17 [lab_technician/reports.php] Assigned report_id: 1 to lab_technician_id: 6
+2025-09-10 19:57:17 [lab_technician/reports.php] Fetched 1 reports
+2025-09-10 19:57:17 [lab_technician/reports.php] Page rendering complete
+2025-09-10 20:00:42 [lab_technician/reports.php] Page accessed
+2025-09-10 20:00:42 [lab_technician/reports.php] User ID: 6, Role: lab_technician
+2025-09-10 20:00:42 [lab_technician/reports.php] Fetched 3 patients
+2025-09-10 20:00:42 [lab_technician/reports.php] Added lab report 'CBC' for patient_id: 10, appointment_id: 20
+2025-09-10 20:00:42 [lab_technician/reports.php] Fetched 2 reports
+2025-09-10 20:00:42 [lab_technician/reports.php] Page rendering complete
+2025-09-10 20:01:15 [patient/dashboard.php] Page accessed
+2025-09-10 20:01:15 [patient/dashboard.php] User ID: 6, Role: lab_technician
+2025-09-10 20:01:15 [patient/dashboard.php] Invalid role (lab_technician), redirecting to index.php
+2025-09-10 20:01:26 [patient/dashboard.php] Page accessed
+2025-09-10 20:01:26 [patient/dashboard.php] User ID: 10, Role: patient
+2025-09-10 20:01:26 [patient/dashboard.php] Fetched full_name: dawood
+2025-09-10 20:01:26 [patient/dashboard.php] Fetched 0 booked appointments
+2025-09-10 20:01:26 [patient/dashboard.php] Debug: Appointment status counts: {"completed":2}
+2025-09-10 20:01:26 [patient/dashboard.php] Fetched 2 active prescriptions
+2025-09-10 20:01:26 [patient/dashboard.php] Fetched 2 recent appointments
+2025-09-10 20:01:26 [patient/dashboard.php] Page rendering complete
+2025-09-10 20:01:30 [patient/reports.php] Page accessed
+2025-09-10 20:01:30 [patient/reports.php] User ID: 10, Role: patient
+2025-09-10 20:01:30 [patient/reports.php] Fetched 2 lab reports for patient_id: 10
+2025-09-10 20:01:30 [patient/reports.php] Page rendering complete
+2025-09-10 20:01:54 [patient/reports.php] Page accessed
+2025-09-10 20:01:54 [patient/reports.php] User ID: 10, Role: patient
+2025-09-10 20:01:54 [patient/reports.php] Fetched 2 lab reports for patient_id: 10
+2025-09-10 20:01:54 [patient/reports.php] Page rendering complete
+2025-09-10 20:01:55 [patient/reports.php] Page accessed
+2025-09-10 20:01:55 [patient/reports.php] User ID: 10, Role: patient
+2025-09-10 20:01:55 [patient/reports.php] Fetched 2 lab reports for patient_id: 10
+2025-09-10 20:01:55 [patient/reports.php] Page rendering complete
+2025-09-10 20:01:56 [patient/reports.php] Page accessed
+2025-09-10 20:01:56 [patient/reports.php] User ID: 10, Role: patient
+2025-09-10 20:01:56 [patient/reports.php] Fetched 2 lab reports for patient_id: 10
+2025-09-10 20:01:56 [patient/reports.php] Page rendering complete
+2025-09-10 20:02:37 [admin/dashboard.php] Page accessed
+2025-09-10 20:02:37 [admin/dashboard.php] User ID: 1, Role: admin
+2025-09-10 20:02:37 [admin/dashboard.php] Fetched full_name: Admin User
+2025-09-10 20:02:37 [admin/dashboard.php] Fetched Razorpay data: totalRevenue=₹3000, successfulPayments=5
+2025-09-10 20:02:37 [admin/dashboard.php] Fetched total_users: 10
+2025-09-10 20:02:37 [admin/dashboard.php] Fetched total_doctors: 3
+2025-09-10 20:02:37 [admin/dashboard.php] Fetched total_patients: 3
+2025-09-10 20:02:37 [admin/dashboard.php] Fetched total_appointments: 7
+2025-09-10 20:02:37 [admin/dashboard.php] Debug: Appointment status counts: {"pending":"7","completed":"13"}
+2025-09-10 20:02:37 [admin/dashboard.php] Fetched total_all_appointments: 20
+2025-09-10 20:02:37 [admin/dashboard.php] Fetched 5 recent appointments
+2025-09-10 20:02:37 [admin/dashboard.php] Page rendering complete
+2025-09-10 20:03:33 [admin/appointments.php] Page accessed
+2025-09-10 20:03:33 [admin/appointments.php] Fetched 20 appointments
+2025-09-10 20:03:33 [admin/appointments.php] Page rendering complete
+2025-09-10 20:04:09 [admin/appointments.php] Page accessed
+2025-09-10 20:04:09 [admin/appointments.php] Fetched 20 appointments
+2025-09-10 20:04:09 [admin/appointments.php] Page rendering complete
+2025-09-10 20:04:13 [admin/dashboard.php] Page accessed
+2025-09-10 20:04:13 [admin/dashboard.php] User ID: 1, Role: admin
+2025-09-10 20:04:13 [admin/dashboard.php] Fetched full_name: Admin User
+2025-09-10 20:04:14 [admin/dashboard.php] Fetched Razorpay data: totalRevenue=₹3000, successfulPayments=5
+2025-09-10 20:04:14 [admin/dashboard.php] Fetched total_users: 10
+2025-09-10 20:04:14 [admin/dashboard.php] Fetched total_doctors: 3
+2025-09-10 20:04:14 [admin/dashboard.php] Fetched total_patients: 3
+2025-09-10 20:04:14 [admin/dashboard.php] Fetched total_appointments: 7
+2025-09-10 20:04:14 [admin/dashboard.php] Debug: Appointment status counts: {"pending":"7","completed":"13"}
+2025-09-10 20:04:14 [admin/dashboard.php] Fetched total_all_appointments: 20
+2025-09-10 20:04:14 [admin/dashboard.php] Fetched 5 recent appointments
+2025-09-10 20:04:14 [admin/dashboard.php] Page rendering complete
+2025-09-10 20:06:53 [admin/dashboard.php] Page accessed
+2025-09-10 20:06:53 [admin/dashboard.php] User ID: 1, Role: admin
+2025-09-10 20:06:53 [admin/dashboard.php] Fetched full_name: Admin User
+2025-09-10 20:06:54 [admin/dashboard.php] Fetched Razorpay data: totalRevenue=₹3000, successfulPayments=5
+2025-09-10 20:06:54 [admin/dashboard.php] Fetched total_users: 10
+2025-09-10 20:06:54 [admin/dashboard.php] Fetched total_doctors: 3
+2025-09-10 20:06:54 [admin/dashboard.php] Fetched total_patients: 3
+2025-09-10 20:06:54 [admin/dashboard.php] Fetched total_appointments: 7
+2025-09-10 20:06:54 [admin/dashboard.php] Debug: Appointment status counts: {"pending":"7","completed":"13"}
+2025-09-10 20:06:54 [admin/dashboard.php] Fetched total_all_appointments: 20
+2025-09-10 20:06:54 [admin/dashboard.php] Fetched 5 recent appointments
+2025-09-10 20:06:54 [admin/dashboard.php] Page rendering complete
+2025-09-10 20:07:00 [admin/appointments.php] Page accessed
+2025-09-10 20:07:00 [admin/appointments.php] Fetched 20 appointments
+2025-09-10 20:07:00 [admin/appointments.php] Page rendering complete
+2025-09-10 20:07:01 [admin/dashboard.php] Page accessed
+2025-09-10 20:07:01 [admin/dashboard.php] User ID: 1, Role: admin
+2025-09-10 20:07:01 [admin/dashboard.php] Fetched full_name: Admin User
+2025-09-10 20:07:02 [admin/dashboard.php] Fetched Razorpay data: totalRevenue=₹3000, successfulPayments=5
+2025-09-10 20:07:02 [admin/dashboard.php] Fetched total_users: 10
+2025-09-10 20:07:02 [admin/dashboard.php] Fetched total_doctors: 3
+2025-09-10 20:07:02 [admin/dashboard.php] Fetched total_patients: 3
+2025-09-10 20:07:02 [admin/dashboard.php] Fetched total_appointments: 7
+2025-09-10 20:07:02 [admin/dashboard.php] Debug: Appointment status counts: {"pending":"7","completed":"13"}
+2025-09-10 20:07:02 [admin/dashboard.php] Fetched total_all_appointments: 20
+2025-09-10 20:07:02 [admin/dashboard.php] Fetched 5 recent appointments
+2025-09-10 20:07:02 [admin/dashboard.php] Page rendering complete
+2025-09-10 20:07:08 [admin/appointments.php] Page accessed
+2025-09-10 20:07:08 [admin/appointments.php] Fetched 20 appointments
+2025-09-10 20:07:08 [admin/appointments.php] Page rendering complete
+2025-09-10 20:08:04 [admin/dashboard.php] Page accessed
+2025-09-10 20:08:04 [admin/dashboard.php] User ID: 1, Role: admin
+2025-09-10 20:08:04 [admin/dashboard.php] Fetched full_name: Admin User
+2025-09-10 20:08:05 [admin/dashboard.php] Fetched Razorpay data: totalRevenue=₹3000, successfulPayments=5
+2025-09-10 20:08:05 [admin/dashboard.php] Fetched total_users: 10
+2025-09-10 20:08:05 [admin/dashboard.php] Fetched total_doctors: 3
+2025-09-10 20:08:05 [admin/dashboard.php] Fetched total_patients: 3
+2025-09-10 20:08:05 [admin/dashboard.php] Fetched total_appointments: 7
+2025-09-10 20:08:05 [admin/dashboard.php] Debug: Appointment status counts: {"pending":"7","completed":"13"}
+2025-09-10 20:08:05 [admin/dashboard.php] Fetched total_all_appointments: 20
+2025-09-10 20:08:05 [admin/dashboard.php] Fetched 5 recent appointments
+2025-09-10 20:08:05 [admin/dashboard.php] Page rendering complete
+2025-09-10 20:08:11 [lab_technician/dashboard.php] Page accessed
+2025-09-10 20:08:11 [lab_technician/dashboard.php] User ID: 1, Role: admin
+2025-09-10 20:08:11 [lab_technician/dashboard.php] Invalid role (admin), redirecting to index.php
+2025-09-10 20:09:17 [admin/dashboard.php] Page accessed
+2025-09-10 20:09:17 [admin/dashboard.php] User ID: 1, Role: admin
+2025-09-10 20:09:17 [admin/dashboard.php] Fetched full_name: Admin User
+2025-09-10 20:09:18 [admin/dashboard.php] Fetched Razorpay data: totalRevenue=₹3000, successfulPayments=5
+2025-09-10 20:09:18 [admin/dashboard.php] Fetched total_users: 10
+2025-09-10 20:09:18 [admin/dashboard.php] Fetched total_doctors: 3
+2025-09-10 20:09:18 [admin/dashboard.php] Fetched total_patients: 3
+2025-09-10 20:09:18 [admin/dashboard.php] Fetched total_appointments: 7
+2025-09-10 20:09:18 [admin/dashboard.php] Debug: Appointment status counts: {"pending":"7","completed":"13"}
+2025-09-10 20:09:18 [admin/dashboard.php] Fetched total_all_appointments: 20
+2025-09-10 20:09:18 [admin/dashboard.php] Fetched 5 recent appointments
+2025-09-10 20:09:18 [admin/dashboard.php] Page rendering complete
+2025-09-10 20:10:03 [doctor/dashboard.php] Page accessed
+2025-09-10 20:10:03 [doctor/dashboard.php] User ID: 2, Role: doctor
+2025-09-10 20:10:03 [doctor/dashboard.php] Fetched full_name: Dr. Sarah Khan
+2025-09-10 20:10:03 [doctor/dashboard.php] Fetched 1 available slots
+2025-09-10 20:10:03 [doctor/dashboard.php] Fetched 18 total bookings
+2025-09-10 20:10:03 [doctor/dashboard.php] Debug: Appointment status counts: {"pending":7,"completed":11}
+2025-09-10 20:10:03 [doctor/dashboard.php] Fetched 5 recent appointments
+2025-09-10 20:10:04 [doctor/dashboard.php] Fetched 0 upcoming availability slots
+2025-09-10 20:10:04 [doctor/dashboard.php] Page rendering complete
+2025-09-10 20:10:51 [patient/dashboard.php] Page accessed
+2025-09-10 20:10:51 [patient/dashboard.php] User ID: 4, Role: patient
+2025-09-10 20:10:51 [patient/dashboard.php] Fetched full_name: Aamir Khan
+2025-09-10 20:10:51 [patient/dashboard.php] Fetched 7 booked appointments
+2025-09-10 20:10:51 [patient/dashboard.php] Debug: Appointment status counts: {"pending":7,"completed":11}
+2025-09-10 20:10:51 [patient/dashboard.php] Fetched 0 active prescriptions
+2025-09-10 20:10:51 [patient/dashboard.php] Fetched 5 recent appointments
+2025-09-10 20:10:51 [patient/dashboard.php] Page rendering complete
+2025-09-10 20:11:58 [patient/dashboard.php] Page accessed
+2025-09-10 20:11:58 [patient/dashboard.php] User ID: 4, Role: patient
+2025-09-10 20:11:58 [patient/dashboard.php] Fetched full_name: Aamir Khan
+2025-09-10 20:11:58 [patient/dashboard.php] Fetched 8 booked appointments
+2025-09-10 20:11:58 [patient/dashboard.php] Debug: Appointment status counts: {"pending":8,"completed":11}
+2025-09-10 20:11:58 [patient/dashboard.php] Fetched 0 active prescriptions
+2025-09-10 20:11:58 [patient/dashboard.php] Fetched 5 recent appointments
+2025-09-10 20:11:58 [patient/dashboard.php] Page rendering complete
+2025-09-10 20:12:03 [patient/dashboard.php] Page accessed
+2025-09-10 20:12:03 [patient/dashboard.php] User ID: 4, Role: patient
+2025-09-10 20:12:03 [patient/dashboard.php] Fetched full_name: Aamir Khan
+2025-09-10 20:12:03 [patient/dashboard.php] Fetched 8 booked appointments
+2025-09-10 20:12:03 [patient/dashboard.php] Debug: Appointment status counts: {"pending":8,"completed":11}
+2025-09-10 20:12:03 [patient/dashboard.php] Fetched 0 active prescriptions
+2025-09-10 20:12:03 [patient/dashboard.php] Fetched 5 recent appointments
+2025-09-10 20:12:03 [patient/dashboard.php] Page rendering complete
+2025-09-10 20:12:18 [patient/dashboard.php] Page accessed
+2025-09-10 20:12:18 [patient/dashboard.php] Not logged in, redirecting to patient/login.php
+2025-09-10 20:12:32 [patient/dashboard.php] Page accessed
+2025-09-10 20:12:32 [patient/dashboard.php] User ID: 10, Role: patient
+2025-09-10 20:12:32 [patient/dashboard.php] Fetched full_name: dawood
+2025-09-10 20:12:32 [patient/dashboard.php] Fetched 0 booked appointments
+2025-09-10 20:12:32 [patient/dashboard.php] Debug: Appointment status counts: {"completed":2}
+2025-09-10 20:12:32 [patient/dashboard.php] Fetched 2 active prescriptions
+2025-09-10 20:12:32 [patient/dashboard.php] Fetched 2 recent appointments
+2025-09-10 20:12:32 [patient/dashboard.php] Page rendering complete
+2025-09-10 20:14:14 [doctor/register.php] Page accessed
+2025-09-10 20:14:14 [doctor/register.php] Page rendering complete
+2025-09-10 20:16:12 [doctor/register.php] Page accessed
+2025-09-10 20:16:12 [doctor/register.php] Inserted user: bikram123, user_id: 11
+2025-09-10 20:16:12 [doctor/register.php] Inserted doctor details for user_id: 11, specialization: Orthopedics
+2025-09-10 20:16:12 [doctor/register.php] Doctor registration successful for user_id: 11
+2025-09-10 20:16:12 [doctor/register.php] Page rendering complete
+2025-09-10 20:18:31 [doctor/register.php] Page accessed
+2025-09-10 20:18:31 [doctor/register.php] Page rendering complete
+2025-09-10 20:19:28 [doctor/register.php] Page accessed
+2025-09-10 20:19:28 [doctor/register.php] Inserted user: bashir123, user_id: 12
+2025-09-10 20:19:28 [doctor/register.php] Inserted doctor details for user_id: 12, specialization: Cardiology
+2025-09-10 20:19:28 [doctor/register.php] Doctor registration successful for user_id: 12
+2025-09-10 20:19:28 [doctor/register.php] Page rendering complete
+2025-09-10 20:19:49 [doctor/register.php] Page accessed
+2025-09-10 20:19:49 [doctor/register.php] Registration failed: Username or email already exists.
+2025-09-10 20:19:49 [doctor/register.php] Page rendering complete
+2025-09-10 20:21:37 [doctor/register.php] Page accessed
+2025-09-10 20:21:37 [doctor/register.php] Page rendering complete
+2025-09-10 20:21:40 [patient/dashboard.php] Page accessed
+2025-09-10 20:21:40 [patient/dashboard.php] User ID: 10, Role: patient
+2025-09-10 20:21:40 [patient/dashboard.php] Fetched full_name: dawood
+2025-09-10 20:21:40 [patient/dashboard.php] Fetched 0 booked appointments
+2025-09-10 20:21:40 [patient/dashboard.php] Debug: Appointment status counts: {"completed":2}
+2025-09-10 20:21:40 [patient/dashboard.php] Fetched 2 active prescriptions
+2025-09-10 20:21:40 [patient/dashboard.php] Fetched 2 recent appointments
+2025-09-10 20:21:40 [patient/dashboard.php] Page rendering complete
+2025-09-10 20:21:45 [patient/dashboard.php] Page accessed
+2025-09-10 20:21:45 [patient/dashboard.php] User ID: 10, Role: patient
+2025-09-10 20:21:45 [patient/dashboard.php] Fetched full_name: dawood
+2025-09-10 20:21:45 [patient/dashboard.php] Fetched 0 booked appointments
+2025-09-10 20:21:45 [patient/dashboard.php] Debug: Appointment status counts: {"completed":2}
+2025-09-10 20:21:45 [patient/dashboard.php] Fetched 2 active prescriptions
+2025-09-10 20:21:45 [patient/dashboard.php] Fetched 2 recent appointments
+2025-09-10 20:21:45 [patient/dashboard.php] Page rendering complete
+2025-09-10 20:22:20 [patient/dashboard.php] Page accessed
+2025-09-10 20:22:20 [patient/dashboard.php] User ID: 10, Role: patient
+2025-09-10 20:22:20 [patient/dashboard.php] Fetched full_name: dawood
+2025-09-10 20:22:20 [patient/dashboard.php] Fetched 0 booked appointments
+2025-09-10 20:22:20 [patient/dashboard.php] Debug: Appointment status counts: {"completed":2}
+2025-09-10 20:22:20 [patient/dashboard.php] Fetched 2 active prescriptions
+2025-09-10 20:22:20 [patient/dashboard.php] Fetched 2 recent appointments
+2025-09-10 20:22:20 [patient/dashboard.php] Page rendering complete
+2025-09-10 20:22:27 [patient/dashboard.php] Page accessed
+2025-09-10 20:22:27 [patient/dashboard.php] User ID: 10, Role: patient
+2025-09-10 20:22:27 [patient/dashboard.php] Fetched full_name: dawood
+2025-09-10 20:22:27 [patient/dashboard.php] Fetched 0 booked appointments
+2025-09-10 20:22:27 [patient/dashboard.php] Debug: Appointment status counts: {"completed":2}
+2025-09-10 20:22:27 [patient/dashboard.php] Fetched 2 active prescriptions
+2025-09-10 20:22:27 [patient/dashboard.php] Fetched 2 recent appointments
+2025-09-10 20:22:27 [patient/dashboard.php] Page rendering complete
+2025-09-10 20:22:30 [patient/dashboard.php] Page accessed
+2025-09-10 20:22:30 [patient/dashboard.php] User ID: 10, Role: patient
+2025-09-10 20:22:30 [patient/dashboard.php] Fetched full_name: dawood
+2025-09-10 20:22:30 [patient/dashboard.php] Fetched 0 booked appointments
+2025-09-10 20:22:30 [patient/dashboard.php] Debug: Appointment status counts: {"completed":2}
+2025-09-10 20:22:30 [patient/dashboard.php] Fetched 2 active prescriptions
+2025-09-10 20:22:30 [patient/dashboard.php] Fetched 2 recent appointments
+2025-09-10 20:22:30 [patient/dashboard.php] Page rendering complete
+2025-09-10 20:22:47 [lab_technician/dashboard.php] Page accessed
+2025-09-10 20:22:47 [lab_technician/dashboard.php] User ID: 10, Role: patient
+2025-09-10 20:22:47 [lab_technician/dashboard.php] Invalid role (patient), redirecting to index.php
+2025-09-10 20:22:52 [patient/dashboard.php] Page accessed
+2025-09-10 20:22:52 [patient/dashboard.php] User ID: 10, Role: patient
+2025-09-10 20:22:52 [patient/dashboard.php] Fetched full_name: dawood
+2025-09-10 20:22:52 [patient/dashboard.php] Fetched 0 booked appointments
+2025-09-10 20:22:52 [patient/dashboard.php] Debug: Appointment status counts: {"completed":2}
+2025-09-10 20:22:52 [patient/dashboard.php] Fetched 2 active prescriptions
+2025-09-10 20:22:52 [patient/dashboard.php] Fetched 2 recent appointments
+2025-09-10 20:22:52 [patient/dashboard.php] Page rendering complete
+2025-09-11 06:14:43 [patient/dashboard.php] Page accessed
+2025-09-11 06:14:43 [patient/dashboard.php] User ID: 10, Role: patient
+2025-09-11 06:14:43 [patient/dashboard.php] Fetched full_name: dawood
+2025-09-11 06:14:43 [patient/dashboard.php] Fetched 0 booked appointments
+2025-09-11 06:14:43 [patient/dashboard.php] Debug: Appointment status counts: {"completed":2}
+2025-09-11 06:14:43 [patient/dashboard.php] Fetched 2 active prescriptions
+2025-09-11 06:14:43 [patient/dashboard.php] Fetched 2 recent appointments
+2025-09-11 06:14:43 [patient/dashboard.php] Page rendering complete
+2025-09-11 07:18:26 [patient/dashboard.php] Page accessed
+2025-09-11 07:18:26 [patient/dashboard.php] User ID: 10, Role: patient
+2025-09-11 07:18:26 [patient/dashboard.php] Fetched full_name: dawood
+2025-09-11 07:18:26 [patient/dashboard.php] Fetched 0 booked appointments
+2025-09-11 07:18:26 [patient/dashboard.php] Debug: Appointment status counts: {"completed":2}
+2025-09-11 07:18:26 [patient/dashboard.php] Fetched 2 active prescriptions
+2025-09-11 07:18:26 [patient/dashboard.php] Fetched 2 recent appointments
+2025-09-11 07:18:26 [patient/dashboard.php] Page rendering complete
+2025-09-11 07:19:03 [doctor/register.php] Page accessed
+2025-09-11 07:19:03 [doctor/register.php] Page rendering complete
+2025-09-11 08:54:48 [patient/dashboard.php] Page accessed
+2025-09-11 08:54:48 [patient/dashboard.php] User ID: 10, Role: patient
+2025-09-11 08:54:48 [patient/dashboard.php] Fetched full_name: dawood
+2025-09-11 08:54:48 [patient/dashboard.php] Fetched 0 booked appointments
+2025-09-11 08:54:48 [patient/dashboard.php] Debug: Appointment status counts: {"completed":2}
+2025-09-11 08:54:48 [patient/dashboard.php] Fetched 2 active prescriptions
+2025-09-11 08:54:48 [patient/dashboard.php] Fetched 2 recent appointments
+2025-09-11 08:54:48 [patient/dashboard.php] Page rendering complete
+2025-09-11 08:55:32 [doctor/dashboard.php] Page accessed
+2025-09-11 08:55:32 [doctor/dashboard.php] User ID: 2, Role: doctor
+2025-09-11 08:55:32 [doctor/dashboard.php] Fetched full_name: Dr. Sarah Khan
+2025-09-11 08:55:32 [doctor/dashboard.php] Fetched 1 available slots
+2025-09-11 08:55:32 [doctor/dashboard.php] Fetched 19 total bookings
+2025-09-11 08:55:32 [doctor/dashboard.php] Debug: Appointment status counts: {"pending":8,"completed":11}
+2025-09-11 08:55:32 [doctor/dashboard.php] Fetched 5 recent appointments
+2025-09-11 08:55:32 [doctor/dashboard.php] Fetched 0 upcoming availability slots
+2025-09-11 08:55:32 [doctor/dashboard.php] Page rendering complete
+2025-09-11 08:56:07 [patient/dashboard.php] Page accessed
+2025-09-11 08:56:07 [patient/dashboard.php] User ID: 10, Role: patient
+2025-09-11 08:56:07 [patient/dashboard.php] Fetched full_name: dawood
+2025-09-11 08:56:07 [patient/dashboard.php] Fetched 0 booked appointments
+2025-09-11 08:56:07 [patient/dashboard.php] Debug: Appointment status counts: {"completed":2}
+2025-09-11 08:56:07 [patient/dashboard.php] Fetched 2 active prescriptions
+2025-09-11 08:56:07 [patient/dashboard.php] Fetched 2 recent appointments
+2025-09-11 08:56:07 [patient/dashboard.php] Page rendering complete
+2025-09-11 08:59:21 [doctor/dashboard.php] Page accessed
+2025-09-11 08:59:21 [doctor/dashboard.php] User ID: 10, Role: patient
+2025-09-11 08:59:21 [doctor/dashboard.php] Invalid role (patient), redirecting to index.php
+2025-09-11 08:59:32 [doctor/dashboard.php] Page accessed
+2025-09-11 08:59:32 [doctor/dashboard.php] User ID: 2, Role: doctor
+2025-09-11 08:59:32 [doctor/dashboard.php] Fetched full_name: Dr. Sarah Khan
+2025-09-11 08:59:32 [doctor/dashboard.php] Fetched 1 available slots
+2025-09-11 08:59:32 [doctor/dashboard.php] Fetched 20 total bookings
+2025-09-11 08:59:32 [doctor/dashboard.php] Debug: Appointment status counts: {"pending":9,"completed":11}
+2025-09-11 08:59:32 [doctor/dashboard.php] Fetched 5 recent appointments
+2025-09-11 08:59:32 [doctor/dashboard.php] Fetched 0 upcoming availability slots
+2025-09-11 08:59:32 [doctor/dashboard.php] Page rendering complete
+2025-09-11 08:59:39 [doctor/prescriptions.php] Page accessed
+2025-09-11 08:59:39 [doctor/prescriptions.php] User ID: 2, Role: doctor
+2025-09-11 08:59:39 [doctor/prescriptions.php] Fetched 9 pending appointments
+2025-09-11 08:59:39 [doctor/prescriptions.php] Fetched 1 chemists
+2025-09-11 08:59:39 [doctor/prescriptions.php] Fetched 2 prescriptions
+2025-09-11 08:59:39 [doctor/prescriptions.php] Fetched 2 lab reports
+2025-09-11 08:59:39 [doctor/prescriptions.php] Page rendering complete
+2025-09-11 09:00:49 [doctor/prescriptions.php] Page accessed
+2025-09-11 09:00:49 [doctor/prescriptions.php] User ID: 2, Role: doctor
+2025-09-11 09:00:49 [doctor/prescriptions.php] Fetched 9 pending appointments
+2025-09-11 09:00:49 [doctor/prescriptions.php] Fetched 1 chemists
+2025-09-11 09:00:49 [doctor/prescriptions.php] Fetched 2 prescriptions
+2025-09-11 09:00:49 [doctor/prescriptions.php] Fetched 2 lab reports
+2025-09-11 09:00:49 [doctor/prescriptions.php] Fetched patient_id: 10 for appointment_id: 23
+2025-09-11 09:00:49 [doctor/prescriptions.php] Inserted prescription for appointment_id: 23
+2025-09-11 09:00:49 [doctor/prescriptions.php] Updated appointment_id: 23 to status 'completed'
+2025-09-11 09:00:49 [doctor/prescriptions.php] Prescription created successfully for appointment_id: 23
+2025-09-11 09:00:49 [doctor/prescriptions.php] Page rendering complete
+2025-09-11 09:01:01 [patient/dashboard.php] Page accessed
+2025-09-11 09:01:01 [patient/dashboard.php] User ID: 2, Role: doctor
+2025-09-11 09:01:01 [patient/dashboard.php] Invalid role (doctor), redirecting to index.php
